@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senetic UK: ex-VAT or inc-VAT? The number that changes the order | BLUNT.</title>
+    <meta name="description" content="Every Senetic line shows two prices, 20% apart. How to read ex-VAT and inc-VAT, why the Cisco licence belongs in the total, and which AI box to pick.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">IT Hardware / Audit &middot; May 7, 2026 &middot; 8 min</div>
+    <h1>Senetic UK: ex-VAT or inc-VAT? The number that changes the order</h1>
+        <p>Open a Senetic product list and you get two prices per line: £6,632.61 ex VAT and £7,959.13 inc VAT for the NVIDIA DGX Spark, £143.52 and £172.22 for the U7-PRO access point. The gap is a constant 20 per cent, which tells you what kind of shop this is — a UK trade storefront that assumes you can reclaim the tax. That assumption decides more about your final bill than any product comparison on the page.</p>
+        <h2>Two prices on every line, one decision</h2>
+        <p>The rule is simple and easy to get wrong. If you are VAT-registered, the ex-VAT figure is your cost and the inc-VAT figure is cash flow, not spend — you reclaim the difference. If you are not registered, the inc-VAT figure is the only number that matters and the smaller one is decoration. Most ordering mistakes on a trade site come from mixing the two: comparing a competitor's ex-VAT price with this site's inc-VAT price, or building a quote from the first column and invoicing a client from the second. Pick a column before you start and stay in it.</p>
+        <h2>The Cisco licence is part of the price</h2>
+        <p>The most expensive misunderstanding on the site is not a switch. Cisco devices here come with a licensing model, and the page states plainly that an active Cisco licence is required to use the device, that the licence is selected for a specific period and renewed on expiry, and that it is assigned to the entire organisation rather than to an individual device. Two tiers exist: Enterprise, described as the basic tier sufficient for most SMB companies, and Advanced, which adds adaptive policy, Netflow v10 and encrypted traffic analysis. They cannot be combined. Under the co-term model the whole organisation must sit on one tier, so if your estate is already on Enterprise, an Advanced licence cannot simply be added.</p>
+        <p>Two further details decide the real cost. The device includes a built-in perpetual network licence, while Cisco DNA features need an active subscription, and the subscription variants — DNA-E, DNX-E, DNA-A, DNX-A — differ mainly in Cisco-side contract terms rather than in what the device does. A switch priced in the hundreds can carry a recurring cost that outlives it, so the total cost of ownership belongs in the same spreadsheet as the ex-VAT price.</p>
+        <h2>Switching: what the PoE range costs</h2>
+        <table>
+            <thead><tr><th>Product</th><th>Ex VAT</th><th>Inc VAT</th><th>Role</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>U7-PRO access point</td><td>£143.52</td><td>£172.22</td><td>Wi-Fi 7 ceiling AP</td></tr>
+            <tr>
+            <td>U6-IW in-wall AP</td><td>£148.85</td><td>£178.62</td><td>in-wall, 2.4 + 5 GHz</td></tr>
+            <tr>
+            <td>USW-24-POE</td><td>£326.99</td><td>£392.39</td><td>24-port managed PoE</td></tr>
+            <tr>
+            <td>USW-48-PoE</td><td>£471.23</td><td>£565.48</td><td>48-port managed PoE</td></tr>
+            <tr>
+            <td>USW-PRO-24-POE</td><td>£629.41</td><td>£755.29</td><td>24-port L2/L3 PoE, 1U</td></tr>
+            <tr>
+            <td>USW-PRO-48-POE</td><td>£1,103.77</td><td>£1,324.52</td><td>48-port L2/L3 PoE, 1U</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/1a8bwOOHMkircDQ7p_bZIJ7rtJf2d4stuMaDfZIWPU_btADTmlvYlSvhzMbFOcFSQzz2F98szMo6yFdY8qJvy0GZO4Ku5XVza_buJx4O34Zkw_c_c?url=https%3A%2F%2Fwww.senetic.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Shop Senetic</a>.</p>
+        <p>Read the table as two ladders. The access-point ladder is short — £143.52 to £148.85 ex VAT, a £5.33 difference between a ceiling unit and an in-wall unit, which is a placement question rather than a budget one. The switch ladder is where the money is: £326.99 for 24 PoE ports, £471.23 for 48, and £629.41 for the Pro 24, which costs almost twice the plain 24-port for the same port count because it adds L2/L3 management. If your network is a single flat segment, that premium buys nothing.</p>
+        <h2>AI workstations: same silicon, four different bills</h2>
+        <p>The AI computers section is the most confusing part of the site, because four listings describe nearly the same machine: NVIDIA DGX Spark Founders Edition EU at £6,632.61 ex VAT, Asus Ascent GX10 with 1TB at £5,172.60, the same Ascent GX10 with 4TB at £7,681.28, and Lenovo ThinkStation PGX with 4TB at £7,162.02. All four are described as Grace Blackwell with 10 GB10 cores and 128GB of memory. The £5,172.60 Asus is the cheapest way onto that platform and the £7,681.28 Asus is the most expensive, which is a £2,508.68 spread for a storage difference and a badge.</p>
+        <h2>Subscriptions are the cheapest line and the easiest mistake</h2>
+        <p>Microsoft 365 Business Basic is £53.60 ex VAT per year, Business Standard £107.21, Copilot £229.32, and Office 365 E3 £245.78. These are annual subscriptions, and they renew — so the per-seat price is the smallest number on the invoice and the only one that repeats. A ten-seat Business Standard order at £107.21 is £1,072.10 ex VAT in year one and again in year two, which is more than the U7-PRO access point, and it will still be more in year three. Buying subscriptions in the same basket as hardware flatters the hardware.</p>
+        <h2>Three ways to check out</h2>
+        <ul>
+            <li>Basket: for a known part number you are buying today, at the listed ex-VAT or inc-VAT price.</li>
+            <li>Enquiry: the site's own list workflow, useful when you need a formal quote rather than a card payment.</li>
+            <li>Project: the third route, and the one to use when a Cisco licence or an add-on has to be attached to the line.</li>
+            <li>Beware the stock message: “The item is out of stock” appears on the same listing page as the price, so a cart is not a reservation.</li>
+            <li>Check the Microsoft promotion page separately — a promotion is not the same as the bestseller price.</li>
+        </ul>
+        <h2>What to skip</h2>
+        <p>Skip the Pro switch if your network has no VLAN or routing requirement, because the L2/L3 premium is the largest unnecessary line in the catalogue. Skip the 4TB AI workstation if the 1TB unit takes the same memory and cores and you have a NAS — the site sells NAS separately, and storage costs less there. Skip any Cisco device ordered without deciding the licence tier first; changing tier later applies to all Cisco devices in the cart.</p>
+        <blockquote><p>On a trade storefront the column you read is the budget you set. Ex-VAT buyers and inc-VAT buyers are not looking at the same shop.</p></blockquote>
+        <h2>Why the site is laid out this way</h2>
+        <p>The structure gives the game away: sections for Ubiquiti, Cisco, HPE Aruba switches, Samsung signage displays, computer drives, NAS and AI computers, each with its own recommended row and each priced twice. This is a reseller's catalogue built for people who order by SKU — the headline bestsellers are subscriptions, the most expensive items are AI workstations and digital signage, and the part numbers are printed next to the names. For the display range, brightness and interactivity move the price: the QH55C sits at £763.58 while the 4,000 cd/m² OM55IN reaches £1,399.02.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/1a8bwOOHMkircDQ7p_bZIJ7rtJf2d4stuMaDfZIWPU_btADTmlvYlSvhzMbFOcFSQzz2F98szMo6yFdY8qJvy0GZO4Ku5XVza_buJx4O34Zkw_c_c?url=https%3A%2F%2Fwww.senetic.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">Browse Senetic UK</a></p>
+        </div>
+        <p>All figures are the ex-VAT and inc-VAT prices shown on the listings at the time of checking, and the licensing terms are summarised from the site's own Cisco licence notes. Prices, tiers and stock move, so the figure at the point of order applies.</p>
+        <p style="font-size:13px;color:#888;">Senetic 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/1a8bwOOHMkircDQ7p_bZIJ7rtJf2d4stuMaDfZIWPU_btADTmlvYlSvhzMbFOcFSQzz2F98szMo6yFdY8qJvy0GZO4Ku5XVza_buJx4O34Zkw_c_c?url=https%3A%2F%2Fwww.senetic.co.uk%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

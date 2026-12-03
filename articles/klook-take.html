@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attraction Tickets: Match the Ticket Shape to the Day | BLUNT.</title>
+    <meta name="description" content="Timed entry, open tickets, passes and add-ons: how to read a Klook attraction listing so the ticket you buy matches the day you actually have.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Travel / Audit &middot; Jul 16, 2026 &middot; 8 min</div>
+    <h1>Attraction Tickets: Match the Ticket Shape to the Day</h1>
+        <p>An attraction listing sells three different things under one photograph: a ticket for a fixed day, a ticket valid inside a window, and a bundle that covers several places. The photos are identical and the price gap looks arbitrary, so people pick the cheapest line and find out at the entrance which one they bought. Klook's home page splits the catalogue into "Things to do" and "Nearby Hotels & Places to Stay"; the first tab is where that distinction decides your day.</p>
+        <h2>Three ticket shapes, three different risks</h2>
+        <p>A timed-entry ticket fixes the day and the hour, which is what you want when the day is planned around one visit. An open ticket fixes the place but not the moment, which suits a city where you will decide in the morning. A pass fixes neither place nor hour but spreads your money across several doors. None is better; they fail in different ways, and the failure is always discovered at the gate rather than at checkout.</p>
+        <p>The useful question is what else is happening that day. A timed slot at nine in the morning is a good buy if the rest of the day is free and a bad buy if your train arrives at ten. An open ticket costs more per visit in most cases and buys the right to be wrong about your own schedule, which on a short trip is often worth paying for.</p>
+        <table>
+            <thead><tr><th>Ticket shape</th><th>What it fixes</th><th>Best for</th><th>How it usually fails</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Timed entry</td><td>The day and the hour of admission</td><td>A day planned around one visit</td><td>A late arrival turns the ticket into a souvenir</td></tr>
+            <tr>
+            <td>Open-day ticket</td><td>The place, not the moment</td><td>Flexible city days</td><td>Assumed valid on any date when it is not</td></tr>
+            <tr>
+            <td>Multi-attraction pass</td><td>Several doors on one payment</td><td>Two or more visits in the same area</td><td>Bought for places you never reach</td></tr>
+            <tr>
+            <td>Add-on or upgrade</td><td>One extra: exhibition, transfer, meal</td><td>One specific thing you already wanted</td><td>Assumed to be inside the base ticket</td></tr>
+            <tr>
+            <td>Guided entry</td><td>A time, a guide and a meeting point</td><td>When context is the point of the visit</td><td>Waiting at the entrance instead of the meeting point</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/f552xPlB6rqlZeWOm84Z9HHtqaHVoBz_bP6oxT3CiJ_byGyv3Rds6DaYzqwsTYGAGfozkdcPAv4uZTd3mmAKDKsM45eexqBEjBf0gTYA_bAUA_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Shop Klook</a>.</p>
+        <h2>Read the inclusion line before the headline</h2>
+        <p>In an attraction ticket, the difference between two options of similar price is usually one line: what is inside. Base admission is one product; admission plus a special exhibition, a shuttle, an audio guide or a meal is another. That line also tells you what will be charged again at the door — cloakroom, a photographed souvenir, a ride inside the park. If the option you are looking at does not say, that is information: it means you are looking at the base product.</p>
+        <h2>The date, the clock and the last admission</h2>
+        <p>Three details sink more visits than price ever does. The first is the date: a fixed day, or a window counted from first use. The second is the clock, which belongs to the destination, not to the time zone your phone displays at home. The third is the last admission, which is earlier than closing time and, at some sites, earlier still on the day you chose. A ticket that is technically valid until eight in the evening can be useless at half past six.</p>
+        <h2>Child rates, age bands and the ruler at the door</h2>
+        <p>Family pricing is where a listing is easiest to misread. Some places price children by age band, others by height, and a few use both depending on the ride. Enter the ages and heights of the people actually going, then check which rule applies to the ticket you selected. A child priced as an adult is an expensive correction at the counter, and proof of age is sometimes asked for, so carry the document that shows it.</p>
+        <h2>A meeting point is not an entrance</h2>
+        <p>Guided visits and day trips are sold with a place to be, and that place is rarely the main gate. It is a shop, a kiosk, a corner with a sign, sometimes a different address entirely. Save the pin so it opens without a signal and read the arrival instruction, which usually asks for ten or fifteen minutes of margin — not because the operator is strict, but because the group leaves on time. Arriving at the attraction's front door when the group meets two streets away is the classic way to miss a tour you have paid for.</p>
+        <h2>When a second attraction actually pays</h2>
+        <p>A pass is arithmetic, and the arithmetic is yours. Count the places you will genuinely enter, not the ones you would like to see, then compare the sum of single tickets with the pass. Two entries usually justify a pass; one never does. The home page also offers "Explore more on Klook" blocks, which are useful for discovering what exists nearby and dangerous for adding a fourth thing to a day that already has three.</p>
+        <h2>Prices and discounts move; options do not</h2>
+        <p>The site runs banners such as "At least 10% off", and small figures appear inside the listings — a <strong>$5</strong> figure on one card, for instance. Neither is the price of your visit: the figure that counts is the one attached to the option, the date and the party size you selected. A $5 line may be a child rate, an add-on or a partial ticket. Compare option against option, and treat the discount banner as a reason to look, not as a measurement.</p>
+        <h2>The ten-minute check before paying</h2>
+        <ul>
+            <li>The type of ticket: fixed day, open window, pass or add-on — and whether the window starts on activation.</li>
+            <li>The last admission time, which is earlier than the closing time printed on the page.</li>
+            <li>What is included, line by line, including shuttle, audio guide and any exhibition inside the site.</li>
+            <li>The age or height rule that applies to each person on the booking, with proof if it is likely to be asked for.</li>
+            <li>Where you have to be, saved as an offline pin, with the arrival margin the listing asks for.</li>
+            <li>The voucher format: phone, print, or exchange at a counter.</li>
+        </ul>
+        <h2>What to book first</h2>
+        <p>Book the anchor first: the one attraction that would ruin the day if it were sold out, on the date that is not negotiable. Then the flexible items around it. Then, in the other tab — "Nearby Hotels & Places to Stay" — the bed, where the checks are a guest name, a check-in window and what is paid on arrival. That order keeps the plan stable when one piece moves.</p>
+        <blockquote><p>Buy the ticket for the hour you will actually be standing at the gate, not the hour you hoped to be.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/f552xPlB6rqlZeWOm84Z9HHtqaHVoBz_bP6oxT3CiJ_byGyv3Rds6DaYzqwsTYGAGfozkdcPAv4uZTd3mmAKDKsM45eexqBEjBf0gTYA_bAUA_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Browse Klook attractions</a></p>
+        </div>
+        <p>Availability, inclusions and entry rules belong to each listing and change by date, so confirm the option, the slot and the entrance on the page before paying. <strong>One careful reading at the right moment is worth more than any discount banner.</strong></p>
+        <p style="font-size:13px;color:#888;">Klook 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/f552xPlB6rqlZeWOm84Z9HHtqaHVoBz_bP6oxT3CiJ_byGyv3Rds6DaYzqwsTYGAGfozkdcPAv4uZTd3mmAKDKsM45eexqBEjBf0gTYA_bAUA_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

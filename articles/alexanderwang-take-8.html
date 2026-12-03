@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alexander Wang: Read the Shape Families Before the Product Names | BLUNT.</title>
+    <meta name="description" content="One belt loop, three shape families. Which tailoring pieces to buy as a pair, why the cami unlocks the drape, and how to check a cropped hem before you order.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Lifestyle / Audit &middot; Oct 24, 2026 &middot; 8 min</div>
+    <h1>Alexander Wang: Read the Shape Families Before the Product Names</h1>
+        <p>The crystal belt loop at Alexander Wang does not sit on one garment. It runs across a cropped blazer, a mini skort and a tailored trouser at the same time, which is the clearest signal on the site: this is a collection built as a set that you are expected to break apart. Read it that way and a long grid of product names becomes three families of shape. Read it as a list of individual pieces and you will buy one beautiful thing that needs a second to work at all.</p>
+        <h2>Three Silhouettes, Three Jobs</h2>
+        <p>Cropped tailoring is the first family, and its job is to move the waistline up. A cropped jacket over a mid-rise trouser or a low-slung skort changes where the body appears to divide, which is why the same person reads completely differently in the two combinations. Drape is the second family: a capelet shirt or an asymmetric midi dress is cut to fall from the shoulder rather than grip the figure, so the fabric draws the line instead of the seam. Volume is the third, and it works the opposite way: a brushed denim hoodie and a relaxed hotfix jean against each other, with nothing structured on top.</p>
+        <h2>The Belted Suit, Piece by Piece</h2>
+        <p>The belt-loop tailoring is the part most people buy as a set, and it is also where three pieces is usually one too many. The jacket and the trouser are the two that keep earning their place: the jacket separates cleanly over denim, and the trouser carries a plain knit or a thin cami. The mini skort is the piece with the shortest reach. It wants a particular evening and a particular pair of legs, and short of that it lives in the wardrobe. Start with two, then decide in a month whether the third was ever necessary.</p>
+        <h2>Draping Is a Layering Decision</h2>
+        <p>Drape only looks effortless when what sits underneath is thin. The capelet shirt is a layer, not a top: over the silk cami it reads as a sleeveless jacket, and worn alone it collapses into a shape that photographs badly. The cami is also what makes the draped midi dress work in a cold month, because the dress is cut to fall open at the shoulder. If only one piece from this family is coming home, make it the cami - it is the one that goes under everything else on the page.</p>
+        <h2>What Pairs With What</h2>
+        <table>
+            <thead><tr><th>Piece</th><th>Wear it with</th><th>Occasion</th><th>Skip it if</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cropped blazer</td><td>Tailored pant or dark denim</td><td>Dinner, private view, party</td><td>You want a long line</td></tr>
+            <tr>
+            <td>Capelet shirt</td><td>Silk cami, slim trouser</td><td>Day turning into evening</td><td>You dislike shoulder volume</td></tr>
+            <tr>
+            <td>Mini skort</td><td>Same blazer, opaque tights</td><td>Night out, seated events</td><td>You will be walking far</td></tr>
+            <tr>
+            <td>Draped midi dress</td><td>Cami under, flat boot</td><td>Wedding guest, supper</td><td>You want structure</td></tr>
+            <tr>
+            <td>Denim hoodie</td><td>Relaxed jean, no jewellery</td><td>Weekend, travel</td><td>You are dressing up</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/d6b7NMN50feb2vORCj2RquVg_afGWkwbYrGUU_bYvbhUYeHdg7EZn8FygAWQbhwwwKoyycaNyHCVe9Ks8KiljqyWAEEsTZsTLV1r5Ap95KTA_c_c?url=https%3A%2F%2Fwww.alexanderwang.com%2Fgb-en%2F" target="_blank" rel="sponsored nofollow noopener">Shop Alexanderwang</a>.</p>
+        <p>The pattern in that table is that every piece wants a partner from a different family. Tailoring wants something soft underneath or a flat shoe below. Drape wants something thin underneath and nothing structured above. Volume wants nothing at all. Once the pattern is visible the buying order writes itself: one tailored piece, one thin layer, one volume piece, and only then the dress for the evening that arrives with an invitation.</p>
+        <h2>Sizing, Hem and the Fitting Room</h2>
+        <p>Cropped jackets are the one place where sizing up is usually wrong, because the shoulder seam is what creates the proportion; a size too large drops the hem past the waist and the whole point disappears. Draped pieces are the opposite - they are cut generously, so the risk is buying too much fabric rather than too little. Four checks settle most of it:</p>
+        <ul>
+            <li>Try the jacket over the thickest knit you own, not over a T-shirt.</li>
+            <li>Measure the waist you want the belt to sit at, not the waist you have now.</li>
+            <li>Check the hem in a seated position: a cropped jacket rises as you sit.</li>
+            <li>Try the dress over the cami you actually intend to wear beneath it.</li>
+            <li>Walk ten steps in the skort before deciding; short hems travel upward.</li>
+        </ul>
+        <h2>One Piece Per Occasion</h2>
+        <p>A realistic split for this collection is one piece per occasion rather than one piece per trend: a tailored set for evenings that require a jacket, a draped layer for days that start at a desk and end at a table, a denim-or-knit piece for the weekend, and a dress for the events that come with an invitation. That is four purchases, and they cover a year of dressing without repeating a look - which is more than a wardrobe of five dresses usually manages.</p>
+        <h2>The Check Before You Order</h2>
+        <p>Two practical notes on the store itself. The signup prompt on the site offers free shipping on every order plus first access to new arrivals, so take it before the first order rather than after. And on a cropped or belted piece the size chart matters more than the letter on the label: these garments are fitted at the waist, and belt loops make alterations awkward and expensive.</p>
+        <blockquote><p>Cropped tailoring raises the waist, drape lowers the shoulder, volume hides both. Pick the line you want, then buy the two pieces that make it.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Choose a shape family first, then the garment. Two pieces from the belt-loop tailoring beat three, the cami is the piece that unlocks everything else, and the denim is the one you will wear most often. Prices, sizes and delivery terms sit on each product page and move with the season, so confirm the current listing and the return window before you commit.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/d6b7NMN50feb2vORCj2RquVg_afGWkwbYrGUU_bYvbhUYeHdg7EZn8FygAWQbhwwwKoyycaNyHCVe9Ks8KiljqyWAEEsTZsTLV1r5Ap95KTA_c_c?url=https%3A%2F%2Fwww.alexanderwang.com%2Fgb-en%2F" target="_blank" rel="sponsored nofollow noopener">Shop Alexander Wang</a></p>
+        </div>
+        <p>Stock, sizes and prices are listed per style rather than in one place, so check the product page - and the return window - before planning an outfit around a particular piece.</p>
+        <p style="font-size:13px;color:#888;">Alexanderwang 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/d6b7NMN50feb2vORCj2RquVg_afGWkwbYrGUU_bYvbhUYeHdg7EZn8FygAWQbhwwwKoyycaNyHCVe9Ks8KiljqyWAEEsTZsTLV1r5Ap95KTA_c_c?url=https%3A%2F%2Fwww.alexanderwang.com%2Fgb-en%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

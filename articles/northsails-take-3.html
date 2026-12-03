@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Sails : bâtir un vestiaire d'hiver, pas un panier | BLUNT.</title>
+    <meta name="description" content="Winter style with sailing roots : ce qui distingue l'apparel du sailing gear, dans quel ordre acheter et pourquoi les voiles restent à part.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Sportswear / Audit &middot; Mar 2, 2026 &middot; 8 min</div>
+    <h1>North Sails : bâtir un vestiaire d'hiver, pas un panier</h1>
+        <p>Une marque de voile qui vend des doudounes pose une question légitime : est-ce un vêtement pour aller sur l'eau ou un vêtement qui en a l'air ? Chez North Sails, la réponse est sur la page d'accueil, sous la forme de deux blocs distincts. L'apparel d'un côté, le sailing gear de l'autre. Ce ne sont pas deux gammes de prix, ce sont deux usages. Tant que cette distinction n'est pas faite, un acheteur choisit une parka à la mode et s'attend à ce qu'elle tienne huit heures sous la pluie, ou l'inverse : il achète une veste technique et la trouve trop rigide pour la ville. La bonne nouvelle est que cette confusion se règle en une question, posée avant d'ouvrir le moindre produit.</p>
+        <h2>Deux usages, pas deux gammes</h2>
+        <p>Le sailing gear est ce qui est conçu pour le pont : coupes qui ne se prennent pas dans un winch, matières qui supportent l'embrun, poches qui ferment. L'apparel est ce qui est conçu pour le reste du temps, en gardant la grammaire visuelle de la voile. La page ne hiérarchise pas les deux, elle les juxtapose sous la formule <em>winter style with sailing roots</em>, ce qui est déjà une réponse : la racine est nautique, le produit est urbain. Votre première décision n'est donc pas un budget, c'est une journée type. Si vous naviguez, allez au sailing gear ; si vous allez au bureau, restez dans l'apparel.</p>
+        <h2>Le bloc Trending Products est une valeur par défaut</h2>
+        <p>La page affiche deux fois un bloc de produits tendance. Dans un magasin qui vend à la fois de la mode et de l'équipement, ce bloc fait un travail précis : il montre ce que les autres acheteurs prennent, ce qui est rarement le produit le plus technique et rarement le plus cher. Utilisez-le comme point de départ quand vous n'avez pas d'avis, et comme point de comparaison quand vous en avez un. Ce qui revient dans ce bloc est généralement ce qui se porte le plus, pas ce qui protège le mieux : deux informations différentes, utiles à deux moments différents — le style d'un côté, la protection de l'autre.</p>
+        <h2>Trois couches, un seul achat</h2>
+        <p>Pour un hiver en ville, la logique de couches du nautisme reste la bonne : une base qui respire, une couche intermédiaire qui garde la chaleur, une enveloppe qui coupe le vent. L'intérêt de ce raisonnement est qu'il permet d'acheter une seule pièce chère — l'enveloppe — et de compléter avec deux pièces moins chères qui viennent de l'apparel. C'est aussi ce qui évite l'erreur classique du début d'hiver : acheter trois pulls et aucune veste, parce que les pulls sont plus agréables à essayer. Commencez par ce qui vous manque réellement à l'extérieur, pas par ce qui se voit le plus. Une enveloppe bien choisie rend lisibles les deux couches du dessous ; trois couches moyennes sous une veste insuffisante restent trois couches moyennes.</p>
+        <table>
+            <thead><tr><th>Besoin d'hiver</th><th>Bloc à ouvrir</th><th>Raison du choix</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Veste d'extérieur pour la ville</td><td>Apparel</td><td>coupe et matières pensées pour la rue</td></tr>
+            <tr>
+            <td>Couche intermédiaire</td><td>Apparel</td><td>se porte seule ou sous l'enveloppe</td></tr>
+            <tr>
+            <td>Pont, embruns, manœuvres</td><td>Sailing Gear</td><td>coupes et détails pensés pour le bateau</td></tr>
+            <tr>
+            <td>Sortie en mer occasionnelle</td><td>Sailing Gear</td><td>protection réelle plutôt que style marin</td></tr>
+            <tr>
+            <td>Voile de classe</td><td>One Design Sails</td><td>catégorie distincte, remise distincte</td></tr>
+            <tr>
+            <td>Tenue de tous les jours</td><td>Trending Products</td><td>ce que les autres acheteurs retiennent</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/c105rGIZCJkijVv3iaFLSfXUWhMt3_aUKSHzJDY9pxhv4CamFUoN5w4Xvyr_bH0i7pYLqwQeEzOir4Ox_a9lpU_aSwvoAa7CHCIYvQsq5lI2ow_c_c?url=https%3A%2F%2Fwww.northsails.com%2Ffr-fr%2F" target="_blank" rel="sponsored nofollow noopener">Shop Northsails</a>.</p>
+        <h2>La voile n'entre pas dans le vestiaire</h2>
+        <p>Les One Design Sails figurent sur la même page, avec une remise propre, et il faut résister à la tentation de les traiter comme un accessoire du vestiaire. Une voile se choisit par classe de bateau, pas par style, et elle n'a rien à voir avec la question de la doudoune. La page le dit à sa manière : les deux blocs ont des conditions différentes et le code de bienvenue de la newsletter exclut explicitement les voiles et les produits North Actionsports Group. Autrement dit, le vêtement et la voile sont deux dossiers séparés, même s'ils partagent une page d'accueil et un logo. Le seul point commun est le calendrier des opérations, pas la manière de choisir.</p>
+        <h2>Ce que change le choix du pays</h2>
+        <p>Avant tout, le site demande la destination de livraison et la langue. Ce n'est pas une formalité : la disponibilité, la devise et les conditions de livraison en dépendent, et une fiche produit vue avant cette étape peut afficher des informations qui ne seront pas les vôtres. Faites-le avant de comparer, pas après. La livraison offerte annoncée sur les voiles est, elle aussi, liée à cette destination : la formule vaut pour ce que la page appelle les One Design Sails, et il faut vérifier dans le panier que le panier entier en bénéficie.</p>
+        <h2>Six arbitrages avant de valider</h2>
+        <ul>
+            <li>Tranchez d'abord l'usage : pont ou ville, sailing gear ou apparel.</li>
+            <li>Choisissez la destination de livraison avant de comparer les prix.</li>
+            <li>Achetez l'enveloppe extérieure en premier, les couches ensuite.</li>
+            <li>Regardez les produits tendance comme un indice, pas comme une recommandation technique.</li>
+            <li>Traitez la voile comme un dossier séparé, avec sa remise et ses conditions.</li>
+            <li>Gardez le code de la newsletter pour l'apparel, jamais pour les voiles.</li>
+        </ul>
+        <blockquote><p>La racine est nautique, mais un vestiaire d'hiver se construit par usage et par couche, pas par nostalgie du pont.</p></blockquote>
+        <h2>La séquence d'achat</h2>
+        <p>Usage, puis destination, puis la pièce extérieure, puis les couches, puis la voile si vous naviguez. En suivant cet ordre, la remise affichée sur l'apparel devient un argument de calendrier et non un argument de choix : on achète la pièce dont on a besoin, à un moment où elle est réduite. Si vous inversez la séquence et partez du pourcentage, vous finirez avec une troisième veste et toujours pas de couche intermédiaire, ce qui est exactement ce que la structure en deux blocs de la page cherche à éviter.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/c105rGIZCJkijVv3iaFLSfXUWhMt3_aUKSHzJDY9pxhv4CamFUoN5w4Xvyr_bH0i7pYLqwQeEzOir4Ox_a9lpU_aSwvoAa7CHCIYvQsq5lI2ow_c_c?url=https%3A%2F%2Fwww.northsails.com%2Ffr-fr%2F" target="_blank" rel="sponsored nofollow noopener">Voir la collection</a></p>
+        </div>
+        <p>Les remises, exclusions et conditions de livraison sont celles affichées sur la page au moment de la commande ; vérifiez-les dans le panier après avoir choisi votre pays de livraison.</p>
+        <p style="font-size:13px;color:#888;">Northsails 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/c105rGIZCJkijVv3iaFLSfXUWhMt3_aUKSHzJDY9pxhv4CamFUoN5w4Xvyr_bH0i7pYLqwQeEzOir4Ox_a9lpU_aSwvoAa7CHCIYvQsq5lI2ow_c_c?url=https%3A%2F%2Fwww.northsails.com%2Ffr-fr%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

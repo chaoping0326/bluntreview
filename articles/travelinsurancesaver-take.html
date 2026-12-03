@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Insurance Saver: what to check before you buy on price | BLUNT.</title>
+    <meta name="description" content="Single trip cover with no age limits, medical screening and a family-run broker: the four questions that decide whether a cheap quote is actually cover.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Travel / Audit &middot; Dec 16, 2025 &middot; 8 min</div>
+    <h1>Travel Insurance Saver: what to check before you buy on price</h1>
+        <p>Travel insurance is the only purchase where the cheapest option and the right option can look identical until the day you claim. That is why the headline on this site is phrased the way it is — save on travel insurance, without scrimping on cover — rather than simply promising the lowest price. A quote is a number; cover is a set of limits, exclusions and conditions. The work of buying well is comparing the second thing while looking at the first.</p>
+        <h2>Start with the trip, not the price</h2>
+        <p>The site's entry point is <strong>single trip travel insurance</strong>, described as a quick quote for a one-off trip abroad, with <strong>no age limits</strong>. That last detail matters more than it sounds: age is the factor that quietly pushes many travellers out of standard policies, and a provider that states no age limits for single trips is worth a look precisely because the alternative is often a specialist policy at a specialist price. If you take one trip a year, a single trip policy is the shape you want. If you take four, the arithmetic changes and it is worth asking whether a multi-trip policy prices better.</p>
+        <table>
+            <thead><tr><th>What to check</th><th>Why it decides the claim</th><th>Typical gap</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Emergency medical limit</td><td>The one number that can bankrupt a trip</td><td>Limit too low for the destination</td></tr>
+            <tr>
+            <td>Repatriation</td><td>Getting you home is separate from treatment</td><td>Included in medical limit only</td></tr>
+            <tr>
+            <td>Pre-existing conditions</td><td>Undisclosed conditions void the policy</td><td>Declared but excluded</td></tr>
+            <tr>
+            <td>Cancellation cover</td><td>Pays before you travel, not after</td><td>Limit below trip cost</td></tr>
+            <tr>
+            <td>Activity cover</td><td>Sports are excluded by default</td><td>Adventure activity not listed</td></tr>
+            <tr>
+            <td>Excess</td><td>The first part of every claim is yours</td><td>High excess on a cheap quote</td></tr>
+            <tr>
+            <td>Destination and duration</td><td>Cover is priced to a region and a number of days</td><td>Trip longer than the policy period</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/79d2cGcVybmV4zk9EBmmSUaXHszA2SYeZJ7wNsBfPbYBJPcEw_a_aPPGdUQw1eC7R2fu_aAx0HVtwI_bQcctQNt0Ou0zd5gNgXAmPFGyDnJGVw_c_c?url=https%3A%2F%2Fwww.travelinsurancesaver.co.uk" target="_blank" rel="sponsored nofollow noopener">Shop Travelinsurancesaver</a>.</p>
+        <h2>Medical cover is the policy, everything else is trimming</h2>
+        <p>A travel policy is bought for one scenario: you become ill or injured abroad and the bill is larger than your savings. Every other element — a delayed bag, a cancelled hotel — is a convenience compared with that. So read the emergency medical limit first, then the repatriation wording, then the excess. If the medical limit is generous but the excess is high, you are covered for catastrophe and paying for the small stuff yourself, which is a rational trade. If the medical limit is thin, no amount of gadget cover compensates.</p>
+        <h2>The pre-existing condition question is not optional</h2>
+        <p>The site keeps a section for people <strong>struggling to find suitable medical cover</strong>, and that phrasing tells you the honest difficulty in this market. Conditions that need declaring range from the obvious to the mundane: a recent investigation, a change of medication, a waiting list appointment. Declare them and accept a higher premium or an exclusion, because a policy bought without disclosure is a policy that can be declined exactly when you need it. The cost of declaring is a few pounds; the cost of not declaring is the whole claim.</p>
+        <h2>A family company with clout: what that means for you</h2>
+        <p>The <strong>A family company, with some serious clout</strong> line is doing two jobs: it says you will deal with people rather than a queue, and it says the policies sit behind a substantial insurer. The second half is the one to verify, because the name on the policy schedule — the underwriter — is who pays the claim, not the broker. Ask for the underwriter's name and check it is a firm you would be comfortable claiming against. A friendly broker is pleasant; a solvent underwriter is essential.</p>
+        <h2>Use the phone, not just the form</h2>
+        <p>There is a <strong>Want to talk</strong> route on the page, and for anything other than a plain vanilla trip it is the better channel. A form cannot ask you the follow-up question that matters — how long you have been on the medication, whether the condition is stable, whether the cruise stops in a country outside the regional band. A ten-minute call can produce a policy that actually covers you, while a quick online purchase can produce one with an exclusion you did not read. Use the form for a price indication, use the phone before you pay for anything complicated.</p>
+        <h2>Where the savings genuinely come from</h2>
+        <p>Cheaper travel insurance usually comes from four places: a higher excess, a lower medical limit, a narrower region definition, and a shorter trip duration. None of those are automatically bad, and all of them are visible if you read the schedule. The saving that is genuinely free comes from buying the right shape of policy for your trip and declaring your circumstances honestly, which avoids paying for cover you cannot use. The saving that is not free is the one that quietly removes the thing you are buying insurance for.</p>
+        <h2>A short pre-purchase checklist</h2>
+        <ul>
+            <li>Write down the trip: destination, dates, cost, and everyone travelling.</li>
+            <li>Check the emergency medical limit and the repatriation wording first.</li>
+            <li>Declare every condition and every medication, including recent changes.</li>
+            <li>Confirm the excess, and decide whether a higher one suits you.</li>
+            <li>List the activities you will actually do and check each is covered.</li>
+            <li>Ask for the underwriter's name before you pay.</li>
+        </ul>
+        <blockquote><p>A quote is a number and cover is a set of limits: compare the second, then decide whether the first is a saving.</p></blockquote>
+        <h2>One trip or a year of trips</h2>
+        <p>Single trip cover is priced per journey, so its value depends on how many journeys you take. Two or three short trips in a year can make a single trip policy look cheap until you add them up, and that is the point at which you should ask what a multi-trip option would cost. Do the addition before you decide, not after. And if a trip is already booked, buy the cover on the same day you book: cancellation cover that starts later than your booking is cover you paid for and cannot use.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/79d2cGcVybmV4zk9EBmmSUaXHszA2SYeZJ7wNsBfPbYBJPcEw_a_aPPGdUQw1eC7R2fu_aAx0HVtwI_bQcctQNt0Ou0zd5gNgXAmPFGyDnJGVw_c_c?url=https%3A%2F%2Fwww.travelinsurancesaver.co.uk" target="_blank" rel="sponsored nofollow noopener">Get a travel insurance quote</a></p>
+        </div>
+        <p>In short: price the trip first, read the medical and repatriation limits before anything else, declare every condition, confirm the excess and the activities, and ask who the underwriter is. Premiums and policy terms change, so the schedule attached to the quote you accept is the document that governs your cover.</p>
+        <p style="font-size:13px;color:#888;">Travelinsurancesaver 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/79d2cGcVybmV4zk9EBmmSUaXHszA2SYeZJ7wNsBfPbYBJPcEw_a_aPPGdUQw1eC7R2fu_aAx0HVtwI_bQcctQNt0Ou0zd5gNgXAmPFGyDnJGVw_c_c?url=https%3A%2F%2Fwww.travelinsurancesaver.co.uk" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

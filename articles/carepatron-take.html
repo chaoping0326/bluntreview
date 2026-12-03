@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carepatron: Choose Practice Software by Tab Count | BLUNT.</title>
+    <meta name="description" content="Notes that draft themselves, reminders that send themselves, billing that runs itself. How a small practice should test practice management and EHR software.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Automotive / Audit &middot; Aug 19, 2026 &middot; 8 min</div>
+    <h1>Carepatron: Choose Practice Software by Tab Count</h1>
+        <p>Count the tabs. That is the fastest way to judge any practice management system, and it takes one afternoon. Sit with whoever runs the clinic and follow a single appointment from booking to payment, writing down every window opened along the way: the calendar, the client record, the note, the invoice, the reminder, the message thread, the payment page. The number you reach is the real specification, and it is almost always higher than the number of features anyone lists on a sales page.</p>
+        <h2>Count the Tabs, Not the Features</h2>
+        <p>Feature lists are written for buyers who compare, not for people who work. A system can have scheduling, messaging, video, notes and billing and still cost six tabs per appointment because each lives in its own corner. Carepatron's own framing is the opposite: less tabs, more focus, with everything in one place. That is a testable claim, and the way to test it is to take the list from your afternoon count and check how many of those windows collapse into one screen.</p>
+        <h2>The Back Office Is Where the Hours Go</h2>
+        <p>Clinical work is not what burns a small practice out; the paperwork around it is. The site puts the point directly — the back office handles itself, you handle the care — and then names the three jobs it means: notes that draft themselves, reminders that send themselves, billing that runs itself. Whatever you think of the phrasing, those three are the correct list. Notes, reminders and invoices are the recurring tasks that expand to fill the evening, and they are the only part of a software decision that shows up in your week.</p>
+        <table>
+            <thead><tr><th>The moment</th><th>What the site claims</th><th>What to check in a trial</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Booking and rescheduling</td><td>Schedule in one place</td><td>Whether the calendar and the client record agree</td></tr>
+            <tr>
+            <td>Before the session</td><td>Reminders send themselves</td><td>How a reminder goes out and who can stop it</td></tr>
+            <tr>
+            <td>During the session</td><td>Notes draft themselves</td><td>How much typing is left after the draft</td></tr>
+            <tr>
+            <td>After the session</td><td>Billing runs itself</td><td>Whether the invoice follows the appointment</td></tr>
+            <tr>
+            <td>Between sessions</td><td>Message</td><td>Whether a thread stays attached to the client</td></tr>
+            <tr>
+            <td>Remote sessions</td><td>Meet</td><td>Whether a client can join from a phone, no app</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/c9f0fR1bKZ57Cea1iJnOPyoi9KmHfi5_b_aiTVgvUoUuyIAN63BENs1AdyZrjNhCfrjewOj6pFAIf5mALragVJWZSurEuTYVBuqzpraCd_aWA_c_c?url=https%3A%2F%2Fcarepatron.com" target="_blank" rel="sponsored nofollow noopener">Shop Carepatron</a>.</p>
+        <p>Read the third column as your homework rather than the vendor's promise. Notes that draft themselves are only useful if the draft is closer to your format than a blank page; reminders only help if the client can reply to them; billing that runs itself saves nothing if you still reconcile payments by hand at month end. Each of those is a ten minute check during a trial and an expensive discovery after a year.</p>
+        <h2>What the Offer Is Really For</h2>
+        <p>The current offer is one dollar a month for the first three months, or half off the first year. Two structures, two different uses. The monthly version is a genuine trial: three months is long enough to run a full billing cycle, discover whether the note format suits your discipline, and find out whether reminders actually reduce no-shows. The annual version is a discount in exchange for commitment, and it only makes sense once you have already answered those questions. Taking the yearly price to save money before you know whether the system fits is the most common way small practices waste a subscription.</p>
+        <h2>Run One Real Week Before You Switch</h2>
+        <p>Do not migrate on a quiet week. Pick a normal week with the usual mix of new clients, cancellations and a late payment, and run the new system alongside the old one for those five days. Enter notes in both, send reminders from the new one, raise one invoice. By Friday you will know three things that no demo shows: how long a note really takes, whether the reminder landed, and whether the invoice was paid without a phone call. If the week is worse than the old way, the discount is irrelevant.</p>
+        <h2>What to Ignore in the Demo</h2>
+        <p>Ignore the dashboard. Everyone's dashboard looks calm in a demo, because it is full of test data and no one has cancelled at short notice. Ignore the feature count as well; a practice of one or two clinicians uses a small fraction of what any system offers, and paying attention to the whole list is how people end up choosing on capability they will never touch. The two things worth watching are how fast a client record opens and how many clicks it takes to finish a note, because those two happen dozens of times a week.</p>
+        <h2>The Data Question to Ask Early</h2>
+        <p>Ask, before the trial ends, what happens to your records if you leave. Every practice manager has heard a story about a system that could export appointments but not notes, or notes but not attachments. The question costs nothing to ask and it changes the decision: a system that hands your data back cleanly is one you can trial without risk, and one that does not is a commitment disguised as a subscription. Ask it in the same conversation as the price.</p>
+        <ul>
+            <li>Count the tabs for one full appointment before shopping.</li>
+            <li>Match that list against what a single screen shows.</li>
+            <li>Use the three month offer as a trial, not the year discount.</li>
+            <li>Run one normal week in parallel with your current system.</li>
+            <li>Ask how notes and attachments come back if you leave.</li>
+        </ul>
+        <blockquote><p>The system that saves you an evening a week is worth more than the one with the longest feature list.</p></blockquote>
+        <h2>The Short Version</h2>
+        <p>Count the windows one appointment opens, then check whether scheduling, reminders, notes, billing and messaging collapse into one place. Test notes, reminders and invoices specifically, since those are the tasks that eat the evening. Use the one dollar for three months as a real trial across a full billing cycle, keep the annual discount for after you have decided, and ask how your data leaves before you put anything into it.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/c9f0fR1bKZ57Cea1iJnOPyoi9KmHfi5_b_aiTVgvUoUuyIAN63BENs1AdyZrjNhCfrjewOj6pFAIf5mALragVJWZSurEuTYVBuqzpraCd_aWA_c_c?url=https%3A%2F%2Fcarepatron.com" target="_blank" rel="sponsored nofollow noopener">Try Carepatron</a></p>
+        </div>
+        <p>The offer terms and the feature descriptions above are the ones shown on the site; pricing, eligibility and the current Black Friday conditions can change, so confirm them on the page before you sign up.</p>
+        <p style="font-size:13px;color:#888;">Carepatron 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/c9f0fR1bKZ57Cea1iJnOPyoi9KmHfi5_b_aiTVgvUoUuyIAN63BENs1AdyZrjNhCfrjewOj6pFAIf5mALragVJWZSurEuTYVBuqzpraCd_aWA_c_c?url=https%3A%2F%2Fcarepatron.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

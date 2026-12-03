@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinko: comprare per occasione e non per collezione, tra cappotti e sera | BLUNT.</title>
+    <meta name="description" content="Come scegliere in Pinko partendo dal calendario e non dal bestseller: tre misure per il cappotto, l'edit Christmas Dream e il paese da impostare subito.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Fashion / Audit &middot; Nov 1, 2026 &middot; 8 min</div>
+    <h1>Pinko: comprare per occasione e non per collezione, tra cappotti e sera</h1>
+        <p>Dicembre si compra a novembre, e questo è già metà del problema. La maggior parte degli acquisti sbagliati non nasce dal prezzo ma dal calendario: si compra un capo per la stagione invece che per una situazione, e poi quel capo non ha dove andare. In Pinko, marchio italiano di abbigliamento femminile, l'ordine utile è l'inverso di quello che suggerisce la home page: prima l'occasione, poi la silhouette, poi il colore, e il prezzo per ultimo.</p>
+        <h2>Prima l'occasione, poi la silhouette</h2>
+        <p>Non partire dalla collezione: parti dalle prossime settimane. Scrivi le tre o quattro situazioni per cui ti vesti davvero — la settimana lavorativa, una sera fuori, un viaggio col freddo, le feste — e compra solo contro quelle. Il guardaroba si rompe quando contiene cinque risposte alla stessa domanda e nessuna alle altre. La silhouette, non il prezzo, è ciò che distingue un capo da tutti gli altri: ed è anche l'unica cosa che non puoi correggere dopo l'acquisto.</p>
+        <table>
+            <thead><tr><th>Occasione</th><th>Silhouette che funziona</th><th>Domanda da farsi prima</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Giornata in ufficio</td><td>Giacca corta sopra un abito dritto</td><td>Si chiude sopra l'abito senza tirare?</td></tr>
+            <tr>
+            <td>Sera ed eventi</td><td>Pizzo o tessuto velato con punto vita segnato</td><td>È foderato? Regge la luce di casa?</td></tr>
+            <tr>
+            <td>Freddo e strati</td><td>Cappotto lungo in lana, o giacca corta in eco-pelliccia</td><td>C'è spazio per la maglia? Dove arriva l'orlo?</td></tr>
+            <tr>
+            <td>Feste</td><td>Paillettes, pizzo e pelliccia sintetica, tagliati per la sera</td><td>Serve per una sera sola? Controlla i resi</td></tr>
+            <tr>
+            <td>Tempo libero</td><td>Maglieria e pantaloni morbidi</td><td>La maglia tiene la forma? Il punto vita è giusto?</td></tr>
+            <tr>
+            <td>Regalo</td><td>Borse, cinture, gioielli, occhiali</td><td>Si può scegliere da una misura invece che da una taglia?</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/d03aVSJQuKd0X_a7cypioqm_asicU2c3S8BmFhXKzTEo2A0p_a4YXodFCxcUtCw9CB_bB6l4ibcGM0yEKOHABu5srt0utPYKIdpZR7MiCKJftg_c_c?url=https%3A%2F%2Fwww.pinko.com" target="_blank" rel="sponsored nofollow noopener">Shop Pinko</a>.</p>
+        <p>Ogni domanda della terza colonna riguarda il corpo, non il capo. Una silhouette è una relazione — spalla e manica, orlo e stivale, vita e cintura — ed è per questo che lo stesso cappotto sta bene a una persona e ne nasconde un'altra. Se la relazione la risolvi sulla carta, la prova in camerino diventa una conferma e non una scoperta.</p>
+        <h2>Il cappotto si decide con tre misure</h2>
+        <p>Il capospalla è dove il taglio italiano si vede meglio e dove un acquisto affrettato costa di più. Un cappotto lungo si gioca su tre numeri: larghezza delle spalle, lunghezza della manica e caduta dalla vita all'orlo. La cucitura della spalla deve stare sull'osso; la manica deve finire sull'osso del polso, così il polsino della maglia resta visibile; l'orlo deve fermarsi dove vuoi che si fermi l'occhio — al polpaccio sopra i pantaloni, appena sopra il ginocchio se l'abito è corto.</p>
+        <p>Una giacca corta segue una regola diversa, perché il suo lavoro è la proporzione e non il calore. Deve finire in vita o all'inizio del bacino: tutto ciò che scende oltre appesantisce lo stesso outfit. Ed è qui che si sbaglia più spesso, comprando la taglia che si indossa nelle maglie invece di quella che serve sopra una maglia.</p>
+        <h2>La magia delle feste, letta per quello che è</h2>
+        <p>La collezione delle feste si presenta con una frase sola: <em>la magia delle feste incontra il glamour scintillante in un sogno dove niente è come appare, ma tutto è perfetto</em>. È una descrizione onesta del contenuto — lustrini, pizzo, eco-pelliccia, gioielli — e anche un avvertimento: sono capi tagliati per la sera, non per l'ufficio. La regola pratica è comprarne uno forte e basta, scelto in modo che funzioni con quello che hai già nell'armadio, invece di tre pezzi che vivono solo a dicembre.</p>
+        <p>Nella stessa pagina compare un capo a 200 €, che per questa fascia è il numero su cui vale la pena ragionare: a quel prezzo si compra un pezzo che deve durare più di una stagione, quindi la domanda non è «quanto costa» ma «quante volte lo metto tra dicembre e febbraio». Se la risposta è meno di cinque, non è un acquisto, è un noleggio pagato per intero.</p>
+        <h2>Accessori: la scala è tutto</h2>
+        <p>Gli accessori sono la via più economica per entrare nel mondo del marchio e la più rapida per cambiare una silhouette che possiedi già. Tre pezzi fanno quasi tutto: una borsa strutturata che sta in piedi quando la appoggi, una cintura che segna la vita su un cappotto o su un abito in maglia, una catena o un paio di orecchini su uno scollo semplice. Sul sito i gioielli sono proposti a strati, più catene insieme, oro e argento mescolati: un look che si copia con due pezzi, non con cinque.</p>
+        <p>La scala è l'unica regola che conta davvero. Una borsa si giudica sulla tua figura e sul peso che porti ogni giorno, non sulla modella. Una cintura si allaccia sul buco centrale, non sull'ultimo. Un gioiello si compra nel metallo che indossi già, altrimenti resta nella scatola: è il modo più comune di spendere bene e usare male.</p>
+        <h2>Il paese di spedizione prima di tutto</h2>
+        <p>Il sito si apre chiedendo di selezionare il paese di spedizione. Quel clic fa più che tradurre la pagina: imposta la valuta, il modo in cui viene presentata l'imposta e la promessa di consegna, e decide se il numero che hai visto in uno screenshot è il numero che troverai al checkout. Un solo catalogo vende in molti mercati, quindi lo stesso prodotto può comparire con cifre diverse a seconda di dove dici di essere. Scegli il paese prima di costruire la lista dei desideri, e il resto della sessione diventa affidabile.</p>
+        <h2>Cosa non comprare al primo ordine</h2>
+        <ul>
+            <li>Il secondo colore di un taglio che non hai ancora indossato.</li>
+            <li>Il pezzo di tendenza in un tessuto che non sai lavare.</li>
+            <li>Un completo comprato dando per scontato che si usino entrambe le parti.</li>
+            <li>Un capo in saldo finale mentre la taglia è ancora un'ipotesi.</li>
+            <li>Tre accessori dello stesso tipo: uno solo verrà usato davvero.</li>
+        </ul>
+        <blockquote><p>Dai un nome all'occasione, scegli la forma che sta alla tua figura, imposta il paese: il prezzo è l'ultima domanda, non la prima.</p></blockquote>
+        <h2>Un ordine che copre l'inverno</h2>
+        <p>Il guardaroba che funziona è piccolo e coerente: un cappotto che si chiude su tutto, un pezzo da sera, una borsa, una cintura. Con questi quattro acquisti copri più occasioni del calendario di cinque acquisti d'impulso, e l'anno prossimo sono ancora lì. Il resto — il pezzo scintillante in più, la seconda borsa, il colore di stagione — è la parte che si aggiunge dopo, quando sai cosa hai indossato davvero.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/d03aVSJQuKd0X_a7cypioqm_asicU2c3S8BmFhXKzTEo2A0p_a4YXodFCxcUtCw9CB_bB6l4ibcGM0yEKOHABu5srt0utPYKIdpZR7MiCKJftg_c_c?url=https%3A%2F%2Fwww.pinko.com" target="_blank" rel="sponsored nofollow noopener">Vai allo shop</a></p>
+        </div>
+        <p>Collezioni, colori e prezzi cambiano con la stagione e con il paese di spedizione selezionato, quindi conferma la scheda prodotto aggiornata prima di ordinare.</p>
+        <p style="font-size:13px;color:#888;">Pinko 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/d03aVSJQuKd0X_a7cypioqm_asicU2c3S8BmFhXKzTEo2A0p_a4YXodFCxcUtCw9CB_bB6l4ibcGM0yEKOHABu5srt0utPYKIdpZR7MiCKJftg_c_c?url=https%3A%2F%2Fwww.pinko.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

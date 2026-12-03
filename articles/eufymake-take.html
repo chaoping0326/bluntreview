@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eufyMake E1: erst das Gerät, dann Tinte, dann Zubehör | BLUNT.</title>
+    <meta name="description" content="Ein UV-Drucker wird in Etappen gekauft: erst Gerät, dann Tinte und Material, dann Verbrauchsteile, zuletzt Zubehör. Die Reihenfolge spart Geld.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Maker Tech / Audit &middot; Nov 3, 2026 &middot; 8 min</div>
+    <h1>eufyMake E1: erst das Gerät, dann Tinte, dann Zubehör</h1>
+        <p>Ein UV-Drucker wird nicht mit einem Klick gekauft, sondern in fünf Etappen. Erst das Gerät, dann Tinte und Material, dann Luftfilter und Haftmatten, und erst am Ende das Zubehör, das die Werkstatt größer macht. Wer diese Reihenfolge umdreht, steht nach zwei Wochen vor einem teuren Kasten und hat nichts, was sich drucken oder verkaufen lässt.</p>
+        <h2>Was der E1 ist — und was er nicht ist</h2>
+        <p>Der <strong>eufyMake E1</strong> ist ein UV-Drucker für den Tisch, der nicht nur Farbe, sondern Textur druckt: Er arbeitet direkt auf Gegenständen, baut Schichten bis 5 mm Höhe auf und greift auf über 300 Materialtexturen zurück, darunter Metall und Holz. Die Farben sollen kräftig und dauerhaft bleiben. Dazu kommen mehr als 20.000 Projekte, Elemente und Vorlagen sowie die Angabe von über vier Millionen gedruckter Teile, mit denen die Seite die Technik belegt. Genannt werden drei Einsatzorte: das Home-Studio, die Garage und der Stand auf dem Kunstmarkt. Das ist die eigentliche Einordnung, und aus ihr folgt die Kaufreihenfolge. Der E1 ist kein Druckdienstleister im Kleinformat, sondern ein Werkzeug für Leute, die ihre eigenen Sachen bedrucken wollen.</p>
+        <p>Die drei Orte sind keine Marketingzeilen, sondern eine Entscheidungshilfe. Das Home-Studio verlangt ein Gerät, das leise und sauber genug für einen Wohnraum ist, deshalb gehört der Luftfilter in die erste Bestellung. Die Garage verlangt Fläche und Vorrat: mehr Matten, mehr Rohlinge, ein fester Platz für die Tinte. Der Kunstmarkt verlangt Stückzahlen und Wiederholbarkeit, also ein Material, das sich nachkaufen lässt, und eine Vorlage, die sich in Serie drucken lässt. Wer weiß, welcher dieser drei Orte der eigene ist, kann die Reihenfolge unten in fünf Minuten auf die eigene Werkstatt übertragen.</p>
+        <h2>Die Reihenfolge in fünf Etappen</h2>
+        <p>Die Tabelle ist absichtlich nüchtern. Sie sagt nicht, was Spaß macht, sondern was in welcher Reihenfolge bezahlt werden sollte.</p>
+        <table>
+            <thead><tr><th>Etappe</th><th>Was dazugehört</th><th>Preis</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>1. Das Gerät</td><td>Der E1 selbst. Jede weitere Entscheidung hängt an diesem Kauf.</td><td>Preis auf der Produktseite; im BFCM bis zu 2.590 $ Nachlass</td></tr>
+            <tr>
+            <td>2. Tinte und ein Material</td><td>UV-Druckfarben plus ein kleiner Satz Druckmaterialien. Ohne beides entsteht kein einziges Stück.</td><td>Preise auf den jeweiligen Sammlungsseiten</td></tr>
+            <tr>
+            <td>3. Der Luftfilter</td><td>Gehört zum Gerät, nicht in die zweite Bestellung. Er entscheidet, ob der Drucker in der Wohnung stehen darf.</td><td>28 $, regulär 34,99 $</td></tr>
+            <tr>
+            <td>4. Die Haftmatten</td><td>Die 10er-Packung Mini-Haftmatten hält kleine Rohlinge plan und ist günstig genug für einen Vorrat.</td><td>24 $, regulär 29,99 $</td></tr>
+            <tr>
+            <td>5. Das Zubehör</td><td>Rotationsdruck-Aufsatz und UV-DTF-Kaschiergerät. Kommt erst, wenn die ersten Drucke verkauft sind.</td><td>je 320 $, regulär 399,99 $</td></tr>
+            </tbody>
+        </table>
+        <p>Das gesamte Sortiment und die aktuellen Preise: <a href="https://app.partnermatic.com/track/1913o8NGokl1XFEjTNVH2oFK7kVVEtNZ7D7HKsda0S42sf8h_a2BghF4PlQxjqY6jLJfWgLL3zzawyAmcupkJQiw4Dqs4XA_b3vqAfIA6N_ag_c_c?url=https%3A%2F%2Fde.eufymake.com%2F" target="_blank" rel="sponsored nofollow noopener">EufyMake entdecken</a>.</p>
+        <p>Ab 100 $ liefert der Shop versandkostenfrei. Filter und Matten passen also ohne Aufpreis in dieselbe Bestellung wie der Drucker — vorausgesetzt, man denkt beim ersten Kauf daran. Genau das ist der teuerste Fehler in dieser Liste, und es ist nicht das Zubehör, sondern der zweite Versand.</p>
+        <h2>Tinte und Material sind der laufende Posten</h2>
+        <p>Ein UV-Drucker verdient sein Geld nicht mit dem Gerät, sondern mit dem, was durch die Düsen geht. eufyMake führt UV-Druckfarben und Druckmaterialien in eigenen Sammlungen, und diese beiden Seiten sind wichtiger als jede Zubehörliste. Gedruckt wird auf Metall, Acryl, Holz und eine lange Liste beschichteter Rohlinge; in den Stimmen auf der Seite werden gebürstetes Aluminium und Acryl für Hinterleuchtung ausdrücklich gelobt. Suchen Sie sich eine Materialfamilie, die Sie vor Ort nachkaufen können — Trinkflaschen, Handyhüllen, Schilder, Geschenke — und kaufen Sie genug für zwanzig Stücke. Zwanzig ist ungefähr die Grenze, an der man aufhört, das Gerät zu lernen, und anfängt, das Produkt zu lernen.</p>
+        <p>Tinte ist kein Einmalkauf. Sie ist die Position, die wiederkommt, und sie entscheidet, ob aus dem Hobby ein Angebot wird. Wer die kleinste Konfiguration nimmt, die für die ersten zwanzig Stücke reicht, lernt den Verbrauch kennen, bevor er ihn bezahlt.</p>
+        <h2>Zubehör, das warten kann</h2>
+        <ul>
+            <li>Rotationsdruck-Aufsatz für den E1 (320 $, regulär 399,99 $): für Flaschen, Trinkbecher und Dosen. Kaufen, wenn ein Kunde Rundungen verlangt, nicht vorher.</li>
+            <li>UV-DTF-Kaschiergerät (320 $, regulär 399,99 $): für Transferarbeiten an Teilen, die nicht unter den Druckkopf passen. Erst sinnvoll, wenn der Flachdruck läuft.</li>
+            <li>Luftfilter (28 $, regulär 34,99 $): die unspektakulärste Position und die, die über den Standort des Geräts entscheidet.</li>
+            <li>Mini-Haftmatten, 10er-Pack (24 $, regulär 29,99 $): Verbrauchsmaterial, kein Zubehör. Nachbestellen, bevor die Packung mitten im Projekt leer ist.</li>
+            <li>eufyMake Care: eigener Artikel neben dem Drucker. Lesen, was abgedeckt ist, bevor man es braucht.</li>
+        </ul>
+        <h2>Der erste Monat</h2>
+        <p>Ein vernünftiger erster Monat besteht aus dem Gerät, einem Tintensatz, einer Materialfamilie, dem Luftfilter und einer Packung Matten. Die Vorlagenbibliothek ist der schnellste Weg zu den ersten zwanzig Stücken: mit einem fertigen Projekt anfangen, das zum gekauften Rohling passt, statt am leeren Blatt zu entwerfen. Danach entscheidet die Arbeit, was als Nächstes kommt. Runde Objekte zeigen auf den Rotationsdruck-Aufsatz, Transferarbeit auf das Kaschiergerät, wachsende Stapel kleiner Rohlinge auf mehr Matten.</p>
+        <p>Die Kundenstimmen auf der Seite folgen demselben Muster: eine Person will individuelle Trinkflaschen verkaufen, eine andere ergänzt eine bestehende Laser- und 3D-Drucker-Werkstatt, eine dritte kommt von Sublimation und Heizpresse und druckt jetzt direkt auf das Produkt. Keine dieser Geschichten beginnt mit dem vollen Katalog.</p>
+        <blockquote><p>Ein UV-Drucker wird nicht einmal gekauft, sondern bei jeder Tintennachbestellung wieder. Deshalb sollte die erste Bestellung die kleinste sein, die noch funktioniert.</p></blockquote>
+        <h2>Was die Aktion verbilligt — und was nicht</h2>
+        <p>Der BFCM Mega Sale nennt bis zu 2.590 $ Nachlass auf den UV-Drucker, 20 % auf das gesamte Zubehör, 9,90-$-Blitzangebote und Bundles für den E1; unterm Strich wirbt die Seite mit bis zu 1.010 $ Ersparnis. Das sind echte Rabatte, und genau deshalb werden die Warenkörbe zu groß. Ein Rabatt auf einen Aufsatz, den man noch nicht braucht, ist keine Ersparnis, sondern eine Ausgabe mit einem freundlicheren Preisschild.</p>
+        <p>Der richtige Moment für die Aktion ist deshalb eng: Gerät, Tinte, Filter, Matten. Nicht das komplette Zubehörregal, und kein Bundle, dessen zweiter Bestandteil ein halbes Jahr im Karton liegt.</p>
+        <h2>Die Reihenfolge in einem Satz</h2>
+        <p>Gerät, Tinte, ein Material, Filter, Matten. Zwanzig Stücke drucken, dann entscheiden, was fehlt. Wer so kauft, gibt weniger aus und hat nach zwei Wochen etwas vorzuweisen; wer umgekehrt kauft, hat einen Stapel Kartons und ein Gerät, das auf Material wartet.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/1913o8NGokl1XFEjTNVH2oFK7kVVEtNZ7D7HKsda0S42sf8h_a2BghF4PlQxjqY6jLJfWgLL3zzawyAmcupkJQiw4Dqs4XA_b3vqAfIA6N_ag_c_c?url=https%3A%2F%2Fde.eufymake.com%2F" target="_blank" rel="sponsored nofollow noopener">Zum Shop</a></p>
+        </div>
+        <p>Der Drucker bleibt nächsten Monat derselbe. Was sich ändert, sind die zwanzig Drucke, an denen man ablesen kann, welches Zubehör den Platz in der Werkstatt verdient hat. Die Tinte kommt ohnehin wieder — hoffentlich für Stücke, die jemand haben will. Wer im ersten Monat zwanzig Stücke druckt, weiß danach, ob aus dem Gerät ein Gewerbe, ein Hobby oder ein Geschenk für die eigene Wohnung wird.</p>
+        <p style="font-size:13px;color:#888;">EufyMake 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/1913o8NGokl1XFEjTNVH2oFK7kVVEtNZ7D7HKsda0S42sf8h_a2BghF4PlQxjqY6jLJfWgLL3zzawyAmcupkJQiw4Dqs4XA_b3vqAfIA6N_ag_c_c?url=https%3A%2F%2Fde.eufymake.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

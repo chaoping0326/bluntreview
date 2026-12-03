@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boty DUX: jak vybrat řadu podle toho, kde je nosíte | BLUNT.</title>
+    <meta name="description" content="Clogs, baleriny, pantofle, tenisky i dětská řada DUXfree: podle čeho vybírat velikost, jak číst DUFLEX a proč se u dětí nevyplatí kupovat dopředu.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Lifestyle / Audit &middot; Sep 28, 2026 &middot; 8 min</div>
+    <h1>Boty DUX: jak vybrat řadu podle toho, kde je nosíte</h1>
+        <p>Nejužitečnější otázka při výběru bot není, jak vypadají, ale kde je budete mít na noze. Domácí pantofle, které vydrží cestu do kuchyně, neobstojí na pěti kilometrech po městě, a tenisky na celodenní chození jsou zbytečně těžké na večer u televize. Sortiment DUX je poskládaný právě podle tohoto použití – vedle sebe tu stojí relaxační obuv, baleriny, pantofle, sandály, tenisky a dětská řada. Kdo začne použitím a ne barvou, vybere během pár minut.</p>
+        <h2>Začněte tím, kde boty nosíte</h2>
+        <p>Rozdělte si týden na tři části: domov, město a sport. Pro domov jsou určené pantofle DUXilette a část řady DUX Clogs, pro město baleriny, tenisky a většina modelů DUXfree, pro sport a delší chůzi pak tenisky, tedy řada Trainer. Toto rozdělení není dokonalé, ale zabrání nejčastější chybě: koupit jedny boty na všechno a pak zjistit, že v nich člověk nevydrží odpoledne. Dvě řady vedle sebe jsou levnější než jedna špatná. A pokud nosíte boty celý den, je lepší mít jednu pohodlnou řadu na každodenní nošení a druhou na výjimky než jednu, která se hodí na všechno.</p>
+        <h2>Pět rodin v nabídce a co od každé čekat</h2>
+        <p>Nabídka se dělí na relaxační obuv (Clogs, DUXilette), baleriny, tenisky (Trainer), dětskou řadu (DUXfree pro děti, dětské Clogs) a doplňkovou řadu HEYBRID s prodyšnou obuví. K tomu stojí samostatně DUX Premium, DUX BIO, DUX Sensi a tři modelové linie DUXfree – Berlin, Toronto a Vancouver. U každé rodiny je jiná otázka: u relaxační obuvi řešíte, zda v ní vydržíte stát, u balerin, zda drží na patě, u tenisek, jak sedí přes nárt. Tabulka shrnuje, na co se ptát.</p>
+        <table>
+            <thead><tr><th>Kde boty nosíte</th><th>Řada DUX</th><th>Na co se před koupí ptát</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Doma, celý den</td><td>Pantofle DUXilette</td><td>Zda mají pevnou patu a nepadají při chůzi</td></tr>
+            <tr>
+            <td>Zahrada, chata, přezouvání</td><td>DUX Clogs</td><td>Zda je možné je nosit i naboso</td></tr>
+            <tr>
+            <td>Do města, k sukni i džínám</td><td>DUX Balerina</td><td>Zda balerina sedí na užší i širší nohu</td></tr>
+            <tr>
+            <td>Celodenní chození</td><td>DUX Trainer</td><td>Jaká je hmotnost a zda má vyjímatelnou vložku</td></tr>
+            <tr>
+            <td>Dítě do školky</td><td>DUX pro děti</td><td>Zda se dítě do boty samo obuje</td></tr>
+            <tr>
+            <td>Léto, voda, pláž</td><td>DUX ZORI</td><td>Zda drží na noze i mokré</td></tr>
+            <tr>
+            <td>Preferujete minimalistický střih</td><td>DUX Premium, DUX BIO</td><td>V čem se liší od základní řady</td></tr>
+            <tr>
+            <td>Prodyšnost na léto</td><td>HEYBRID</td><td>Zda sedí na šířku nohy</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/561172RKDTE_b9Mz7fycDk_a6xZ5_boYRZXqsi476uGl14imo7XN6Uih7snS8Mhmuq1q3vksyZPzBnWAhnPKi2_bKLy6LjZHUvNTPewq2cJaSw_c_c?url=https%3A%2F%2Fwww.boty-dux.cz%2F" target="_blank" rel="sponsored nofollow noopener">Shop Boty Dux</a>.</p>
+        <h2>DUFLEX a Proč DUX: dvě stránky, které rozhodují</h2>
+        <p>Web nabízí dvě místa, která byste měli otevřít ještě před výběrem modelu: stránku DUFLEX systém a stránku Proč DUX. První vysvětluje, jak je obuv konstruovaná a co znamenají jednotlivé prvky, druhá shrnuje, proč značka tento přístup zvolila. Tyto dvě stránky jsou užitečnější než fotky produktů, protože popisují princip, který platí pro celou řadu. Přečtěte je jednou a při výběru se k nim vracejte jen u modelů, které se vymykají – tedy u Premium, BIO a DUXfree.</p>
+        <h2>Děti: jediná kategorie, kde se nevyplatí kupovat dopředu</h2>
+        <p>U dospělých platí, že bota má sedět hned. U dětí se k tomu přidává druhá podmínka: dítě si botu musí samo obout a vyzout, jinak ji přestane nosit. Dětská řada proto zahrnuje modely, které se obouvají snadno, a rodiče by u nich měli řešit hlavně zapínání a šířku, ne velikost na příští rok. Bota o číslo větší je pro dítě nepohodlná hned a v praxi se odmítá. Pokud si nejste jistí, vezměte aktuální velikost a ověřte ji podle stránky Jak vybrat velikost.</p>
+        <h2>Velikost: změřte nohu, ne starou botu</h2>
+        <p>Nejspolehlivější postup je změřit obě nohy vpodvečer, kdy jsou mírně oteklé, a to od paty k nejdelšímu prstu. Číslo z metru porovnejte s tabulkou u konkrétního modelu, protože řady se mohou lišit střihem. Stará bota je špatná pomůcka – má už vytlačenou stélku a často jinou velikost než při koupi. Zvláštní pozornost věnujte šířce: pokud máte širší nohu, nestačí vzít větší velikost, protože ta prodlouží botu, ale ne rozšíří.</p>
+        <h2>Barvy, varianty a co opravdu potřebujete</h2>
+        <p>Většina modelů existuje v několika barvách a některé v dětské i dospělé verzi. Při výběru barvy pomáhá jedno pravidlo: jedna neutrální barva na každodenní nošení a jedna výrazná, kterou skutečně unesete. U relaxační obuvi je neutrální varianta praktičtější, protože se nosí k domácímu oblečení; u balerin a tenisek se vyplatí držet se barvy, která ladí s tím, co máte ve skříni. Dětské modely v pestrých barvách mají ještě jednu výhodu – snáz se najdou v šatně.</p>
+        <h2>Co zkontrolovat před objednáním</h2>
+        <p>Ceny u jednotlivých modelů najdete přímo na stránce produktu, stejně jako dostupné velikosti a barvy. Před dokončením objednávky je rozumné projít si stránku Doprava a platba a stránku Reklamační řád – první řekne, jak dlouho bude zásilka na cestě, druhá, co dělat, když bota nesedí. Obě stránky jsou v patičce webu a jejich obsah se může měnit, takže se na ně obraťte přímo, ne na zkušenosti z diskusí. U oblíbených modelů se navíc velikosti mohou rychle vyprodávat.</p>
+        <h2>Údržba a druhá sezóna</h2>
+        <p>Aby bota vydržela víc než jednu sezónu, stačí málo: nechat ji po nošení vyschnout mimo topení, nevkládat ji do pračky a střídat dvě řady místo jedné. U relaxační obuvi a pantoflí se vyplatí kontrolovat stélku – pokud se posune nebo ohne, bota začne tlačit, i když je jinak v pořádku. U dětských modelů počítejte s tím, že je dítě odloží dřív, než je opotřebí, takže druhý pár stejné velikosti nemá smysl kupovat dopředu.</p>
+        <ul>
+            <li>Rozdělte si nošení na domov, město a delší chůzi – a vyberte řadu pro každé zvlášť.</li>
+            <li>Změřte obě nohy a porovnejte je s tabulkou u konkrétního modelu.</li>
+            <li>U dětí řešte hlavně zapínání a šířku, ne velikost na příští rok.</li>
+            <li>Přečtěte si stránku DUFLEX a Proč DUX, než začnete filtrovat podle barev.</li>
+            <li>Ceny a dostupnost ověřte na stránce produktu, ne v souhrnných přehledech.</li>
+        </ul>
+        <blockquote><p>Bota, kterou si dítě samo neobuje, zůstane ve skříni – bez ohledu na to, jak je kvalitní.</p></blockquote>
+        <h2>Rychlé rozhodnutí</h2>
+        <p>Na domov pantofle, na zahradu clogs, do města baleriny nebo tenisky, na celý den Trainer, na léto ZORI a pro dítě model, který zvládne samo. Pokud váháte mezi dvěma řadami, vyberte tu, kterou budete nosit častěji – druhá může počkat na další sezónu. A pokud jste mezi velikostmi, změřte nohu znovu a porovnejte s tabulkou u konkrétního modelu, ne s obecnou tabulkou velikostí.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/561172RKDTE_b9Mz7fycDk_a6xZ5_boYRZXqsi476uGl14imo7XN6Uih7snS8Mhmuq1q3vksyZPzBnWAhnPKi2_bKLy6LjZHUvNTPewq2cJaSw_c_c?url=https%3A%2F%2Fwww.boty-dux.cz%2F" target="_blank" rel="sponsored nofollow noopener">Do e-shopu DUX</a></p>
+        </div>
+        <p>Konkrétní ceny, barvy a dostupné velikosti jsou uvedené na stránce každého produktu a mění se podle sezóny a doplňování skladu. Ověřte si je před objednávkou, stejně jako podmínky dopravy a reklamace, které najdete v patičce webu.</p>
+        <p style="font-size:13px;color:#888;">Boty Dux 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/561172RKDTE_b9Mz7fycDk_a6xZ5_boYRZXqsi476uGl14imo7XN6Uih7snS8Mhmuq1q3vksyZPzBnWAhnPKi2_bKLy6LjZHUvNTPewq2cJaSw_c_c?url=https%3A%2F%2Fwww.boty-dux.cz%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

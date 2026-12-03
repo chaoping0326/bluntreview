@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claudio Miceli: comprare i nuovi arrivi per fascia | BLUNT.</title>
+    <meta name="description" content="I nuovi arrivi vanno da 39 a 1.400 euro: come leggere la scala dei prezzi, usare il 15% della newsletter e scegliere senza rincorrere lo sconto.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Fashion / Audit &middot; Aug 17, 2026 &middot; 8 min</div>
+    <h1>Claudio Miceli: comprare i nuovi arrivi per fascia</h1>
+        <p>In un negozio multimarca la pagina dei nuovi arrivi non è una vetrina, è una scala. I prezzi visibili su Claudio Miceli vanno da 39 a 1.400 euro, e la distanza fra il primo e l'ultimo non è casuale: ogni gradino corrisponde a un modo diverso di costruire il guardaroba, e ogni gradino ha una sua logica di acquisto. Chi guarda solo il prezzo più basso compra un dettaglio; chi guarda solo quello più alto compra una dichiarazione. La maggior parte delle persone ha bisogno di qualcosa nel mezzo, e il mestiere è riconoscerlo prima di aprire il carrello.</p>
+        <h2>La scala dei prezzi è la mappa</h2>
+        <p>Prima di scorrere le fotografie conviene decidere in quale fascia vuoi stare, perché la fascia determina anche il tipo di decisione. Sotto i 100 euro stai comprando un pezzo che aggiunge una nota a un guardaroba già esistente; fra 100 e 300 euro stai comprando qualcosa che deve lavorare con il resto; sopra i 400 euro stai comprando il pezzo che definisce la stagione, e lì l'errore costa.</p>
+        <table>
+            <thead><tr><th>Fascia</th><th>Che ruolo ha nel guardaroba</th><th>Come decidere</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Fino a 100 €</td><td>La nota che completa un look già esistente</td><td>Prendi se hai già il resto</td></tr>
+            <tr>
+            <td>100-300 €</td><td>Il pezzo che deve lavorare ogni settimana</td><td>Verifica gli abbinamenti prima di pagare</td></tr>
+            <tr>
+            <td>300-500 €</td><td>La scelta di stagione</td><td>Un solo pezzo per stagione, non due</td></tr>
+            <tr>
+            <td>500-900 €</td><td>Il capo che si indossa per anni</td><td>Chiediti se lo porti fra tre inverni</td></tr>
+            <tr>
+            <td>Oltre 1.000 €</td><td>La dichiarazione</td><td>Solo se sostituisce qualcosa, non se aggiunge</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/42e6XhP86OVswcLwCaEsczAtXyrJjKMxI3Mvq9IYANbK8_bGt_bj41z0vz4zgvC4tbaA2sgaDWMR8SBG_auZGqUlX9aNMg3zAPT4OXf1VjGOg_c_c?url=https%3A%2F%2Fshop.claudiomiceli.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Shop</a>.</p>
+        <p>La regola che tiene insieme la tabella è semplice: più sali, meno pezzi compri. Due acquisti da 450 euro nella stessa stagione pesano più di uno da 855, e il secondo caso è quasi sempre quello che si porta meglio, perché il pezzo costoso viene scelto con calma mentre il primo si compra per compensare qualcosa. Se ti accorgi di stare per aggiungere un secondo pezzo nella fascia alta, fermati e chiediti quale dei due userai davvero.</p>
+        <h2>Il 15% della newsletter ha una regola precisa</h2>
+        <p>L'iscrizione alla newsletter dà un codice del 15 per cento, e la condizione conta quanto lo sconto: vale sugli articoli non in saldo. Questo cambia la strategia in modo netto. Il codice va usato sul pezzo a prezzo pieno che hai già scelto, non su quello che speravi di trovare scontato: applicarlo a un capo in saldo non è possibile, e costruire l'acquisto intorno all'idea di sommarlo a un ribasso porta solo a delusioni al checkout. Il modo corretto è decidere il pezzo, poi iscriversi, poi usare il codice su quello.</p>
+        <h2>Leggere i nuovi arrivi in tre passaggi</h2>
+        <p>Primo passaggio: guarda la sezione dei nuovi arrivi una volta sola e senza aprire niente. Serve a capire quale registro propone il negozio in questo momento, non a scegliere. Secondo passaggio: riapri solo i pezzi che stanno nella fascia che hai deciso, e per ciascuno chiediti con cosa lo indosseresti lunedì. Terzo passaggio: chiudi tutto e torna il giorno dopo. Se il pezzo ti interessa ancora, era una scelta; se ti interessava solo perché era appena arrivato, il tempo te lo ha detto gratis.</p>
+        <h2>Spedizione in Italia: il dettaglio che decide i tempi</h2>
+        <p>Il negozio spedisce in Italia, ed è l'informazione che sembra banale e che invece determina quando puoi contare sul capo. Se ti serve per una data precisa, ordina con margine e verifica i tempi indicati nella pagina prima di pagare; se il capo serve per un evento vicino, il rischio non è il prezzo ma l'attesa. Un acquisto fatto con una settimana di anticipo è un acquisto ragionato, uno fatto il giorno prima è una scommessa, e la differenza non dipende dal negozio.</p>
+        <h2>Tre pezzi, un inverno: la prova pratica</h2>
+        <p>Un guardaroba funziona quando tre pezzi diversi fra loro riescono a coprire la settimana. Prova a comporre la terna prima di comprare: un capo di base che indossi due volte su cinque, un capo di mezzo che regga l'ufficio, un capo esterno che regga la strada. Se nella pagina dei nuovi arrivi trovi un solo pezzo che entra nella terna, quello è il tuo acquisto; se ne trovi tre che fanno lo stesso lavoro, stai guardando tre versioni della stessa scelta e non tre scelte. Questo esercizio costa dieci minuti e risparmia la seconda giacca inutile, che è l'errore più frequente quando si guarda una pagina ricca di proposte.</p>
+        <h2>Cosa non comprare</h2>
+        <p>Tre cose che si rimpiangono. La prima: due pezzi nella stessa fascia alta nella stessa stagione. La seconda: un capo comprato per giustificare il codice del 15 per cento, cioè un articolo scelto dopo lo sconto e non prima. La terza: il pezzo più costoso della pagina comprato come primo acquisto, senza avere in casa nulla con cui portarlo. Un capo da 855 o 1.400 euro non ha bisogno di essere giustificato, ma ha bisogno di un guardaroba che lo sostenga.</p>
+        <ul>
+            <li>Decidi la fascia di prezzo prima di aprire i nuovi arrivi.</li>
+            <li>Nella fascia alta compra un pezzo per stagione, non due.</li>
+            <li>Usa il 15% sul capo a prezzo pieno già scelto.</li>
+            <li>Guarda la pagina due volte, a un giorno di distanza.</li>
+            <li>Controlla i tempi di spedizione in Italia prima di pagare.</li>
+        </ul>
+        <blockquote><p>Più sali nella scala dei prezzi, meno pezzi compri: è l'unico modo perché il guardaroba regga.</p></blockquote>
+        <h2>In sintesi</h2>
+        <p>La scala va da 39 a 1.400 euro e ogni fascia ha la sua decisione: sotto i 100 euro completi, fra 100 e 300 costruisci, sopra i 400 definisci la stagione e compri un pezzo solo. Il codice del 15 per cento vale sui capi non in saldo, quindi va usato sul pezzo già scelto a prezzo pieno. La spedizione in Italia richiede margine se hai una data, e la seconda visita alla pagina è il filtro più economico che esista.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/42e6XhP86OVswcLwCaEsczAtXyrJjKMxI3Mvq9IYANbK8_bGt_bj41z0vz4zgvC4tbaA2sgaDWMR8SBG_auZGqUlX9aNMg3zAPT4OXf1VjGOg_c_c?url=https%3A%2F%2Fshop.claudiomiceli.com%2F" target="_blank" rel="sponsored nofollow noopener">Scopri i nuovi arrivi</a></p>
+        </div>
+        <p>I prezzi citati sono quelli pubblicati nella pagina al momento della scrittura; disponibilità, taglie, condizioni del codice newsletter e tempi di spedizione in Italia vanno verificati sul sito prima dell'acquisto.</p>
+        <p style="font-size:13px;color:#888;">Shop 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/42e6XhP86OVswcLwCaEsczAtXyrJjKMxI3Mvq9IYANbK8_bGt_bj41z0vz4zgvC4tbaA2sgaDWMR8SBG_auZGqUlX9aNMg3zAPT4OXf1VjGOg_c_c?url=https%3A%2F%2Fshop.claudiomiceli.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

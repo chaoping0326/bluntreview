@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coofandy.de: erst der Anlass, dann das Set | BLUNT.</title>
+    <meta name="description" content="Blazer-Hosen-Set, 89-Euro-Schwelle, 30 Tage Rückgabe: wie du bei COOFANDY.DE nach Anlass kaufst, statt nach Kategorie und Rabattschild.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Lifestyle / Audit &middot; Aug 15, 2026 &middot; 8 min</div>
+    <h1>Coofandy.de: erst der Anlass, dann das Set</h1>
+        <p>Wer bei COOFANDY.DE nach Kategorie einkauft, landet schnell bei fünf Teilen, die einzeln gut aussehen und zusammen nicht funktionieren. Der Grund ist die Sortierung: Hemden, Hosen, Sets und Jacken stehen nebeneinander, und der Warenkorb kennt keinen Anlass. Dabei ist der Anlass die einzige Frage, die vor dem ersten Klick beantwortet werden muss — Büro ohne Krawatte, Feier mit Krawatte, Alltag am Wochenende. Danach entscheidet sich, ob du ein Set brauchst oder ein einzelnes Teil, und erst dann lohnt der Blick auf den Preis.</p>
+        <h2>Der Anlass entscheidet, nicht die Kategorie</h2>
+        <p>Der Unterschied zwischen einem guten und einem nutzlosen Einkauf liegt selten im Geschmack, sondern im Anlass, für den gekauft wurde. Ein Set, das im Büro funktioniert, ist am Wochenende zu viel; ein einzelnes Freizeitteil rettet keinen Termin. Schreibe deshalb vor dem Stöbern einen Satz auf: Wo trägst du das, wie oft im Monat, und mit welchen Schuhen. Wenn du diesen Satz nicht schreiben kannst, ist der Anlass noch nicht klar und der Warenkorb wird es auch nicht sein.</p>
+        <h2>Das Set ist der Anker</h2>
+        <p>Das Casual Blazer-Hosen-Set mit Kontrastkragen für 109,99 Euro ist der Anker im Sortiment, weil es die einzige Kombination ist, bei der Oberteil und Unterteil schon aufeinander abgestimmt sind. Wer ein Set kauft, kauft einen fertigen Look und spart die Entscheidung, die sonst schiefgeht. Wer zwei Einzelteile kauft, muss diese Entscheidung selbst treffen — und das gelingt nur, wenn beide Teile dieselbe Preisstufe und denselben Grad an Förmlichkeit haben. Ein Blazer zu einer Freizeithose ist kein Look, sondern ein Kompromiss.</p>
+        <h2>Die 89-Euro-Schwelle und die Rechnung</h2>
+        <p>Der Versand ist ab 89 Euro kostenlos, und im Sortiment liegt fast alles darunter oder knapp darüber. Das macht die Schwelle zur eigentlichen Preisliste. Die Tabelle rechnet mit Preisen, die auf der Seite stehen, und zeigt, wo sich der zweite Artikel lohnt und wo er nur Füllware wäre.</p>
+        <table>
+            <thead><tr><th>Situation</th><th>Was du tust</th><th>Rechnung</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Nur das Set</td><td>Blazer-Hosen-Set bestellen</td><td>109,99 €, versandkostenfrei</td></tr>
+            <tr>
+            <td>Set plus Hemd</td><td>ein zweites Teil ergänzen</td><td>ab 155,98 €, zwei Looks</td></tr>
+            <tr>
+            <td>Zwei günstige Teile</td><td>45,99 € + 45,99 €</td><td>91,98 €, Schwelle erreicht</td></tr>
+            <tr>
+            <td>Ein einzelnes Teil</td><td>Versand einkalkulieren</td><td>45,99 € plus Versandkosten</td></tr>
+            <tr>
+            <td>Knapp darunter</td><td>nicht mit Füllware aufstocken</td><td>73,99 € sind 15,01 € zu wenig</td></tr>
+            <tr>
+            <td>Genau auf der Schwelle</td><td>89,00 € im Warenkorb</td><td>versandkostenfrei, kein Zusatz nötig</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/8528wPBHQ3ZKftd_amvjuStMFa_bC_b14dY168VpSiIvlexS3O4F5cEGk_aozPOG3zq2Mv_boIx8aPv0fRGq8W_aVGM_aIP7EUy_bn_bE8aEU65pfZA_c_c?url=https%3A%2F%2Fcoofandy.de%2F" target="_blank" rel="sponsored nofollow noopener">Shop Coofandy</a>.</p>
+        <p>Die letzte Zeile ist die wichtigste. Wer bei 73,99 Euro steht, hat zwei ehrliche Möglichkeiten: ein Teil ergänzen, das er wirklich tragen will, oder die Versandkosten zahlen und mit dem kleineren Warenkorb gehen. Ein zusätzliches Teil, das nur die Schwelle überschreitet, kostet immer mehr als der Versand, den es spart — das ist keine Meinung, sondern die Rechnung, die oben steht.</p>
+        <h2>Zehn Prozent für die erste Bestellung</h2>
+        <p>Für die Anmeldung zum Newsletter gibt es zehn Prozent auf die erste Bestellung. Der Gutschein ist am nützlichsten, wenn du ihn auf das Set legst, das du ohnehin wolltest, und nicht auf ein Teil, das du erst wegen des Rabatts interessant findest. Wichtig ist außerdem der Hinweis im Kleingedruckten: Versand, Steuern und Rabattcodes werden an der Kasse berechnet. Der Preis im Warenkorb ist also eine Zwischensumme, und der Betrag, der am Ende abgebucht wird, entsteht erst im letzten Schritt. Genau dort entscheidet sich, ob der Rabatt wirklich zehn Prozent wert war.</p>
+        <h2>Anprobieren, nicht hoffen</h2>
+        <p>Es gibt 30 Tage Rückgaberecht, und das gehört zum Kalkül dazu. Bei Anzügen und Blazern ist die Passform der einzige Faktor, den keine Produktseite beantwortet: Schulterbreite, Ärmellänge und der Sitz an der Taille entscheiden, ob ein Set getragen wird oder im Schrank hängt. Bestelle deshalb deine tatsächliche Größe, probiere das Set zu Hause mit den Schuhen an, die du dazu tragen willst, und behalte die Verpackung, solange die Frist läuft. Ein Umtausch in derselben Bestellung ist günstiger als eine zweite Bestellung nach zwei Wochen.</p>
+        <h2>Maße statt Größenetiketten</h2>
+        <p>Bevor du bestellst, miss drei Dinge an einem Teil, das dir wirklich passt: die Schulternaht von Naht zu Naht, die Ärmellänge ab Schulter und den Umfang an der Taille. Diese drei Zahlen sagen mehr über die Passform eines Blazers als jede Größenangabe, weil sie sich zwischen Marken und Schnitten unterschiedlich verschieben. Vergleiche sie mit der Maßtabelle auf der Produktseite und entscheide danach, nicht nach der Größe, die du in anderen Läden trägst. Wenn du zwischen zwei Größen stehst, nimm die größere und lass sie sitzen — ein zu enges Set wird nicht getragen, ein etwas weiteres kann enger wirken, wenn die Ärmel stimmen.</p>
+        <h2>Was du nicht kaufen solltest</h2>
+        <p>Drei Dinge, die fast immer schiefgehen. Erstens: das zweite Set in einer ähnlichen Farbe, solange das erste noch nicht getragen wurde. Zweitens: Füllware, um die 89 Euro zu erreichen — der Klassiker, der den Versand spart und 45,99 Euro kostet. Drittens: ein einzelnes Teil aus der obersten Preisstufe als Erstkauf, ohne dass du weißt, ob dir der Schnitt liegt; die 131,99-Euro-Stufe ist kein Einstieg, sondern eine Entscheidung. Und wer ein Set für einen Termin in zwei Wochen braucht, sollte die Lieferzeit prüfen, bevor er bestellt, nicht danach.</p>
+        <ul>
+            <li>Schreibe den Anlass auf, bevor du die Kategorie öffnest.</li>
+            <li>Nimm das Set als Anker, wenn du keinen fertigen Look bauen willst.</li>
+            <li>Rechne die 89-Euro-Schwelle im Warenkorb nach, nicht danach.</li>
+            <li>Lege den Newsletter-Rabatt auf das Teil, das du ohnehin wolltest.</li>
+            <li>Prüfe an der Kasse, was Steuern und Versand aus der Summe machen.</li>
+        </ul>
+        <blockquote><p>Ein zusätzliches Teil, das nur die Versandschwelle überschreitet, kostet immer mehr als der Versand.</p></blockquote>
+        <h2>Kurz gesagt</h2>
+        <p>Erst der Anlass, dann das Set: das Blazer-Hosen-Set für 109,99 Euro ist der Anker, zwei Einzelteile brauchen dieselbe Förmlichkeit. Die 89-Euro-Schwelle entscheidet über den Versand, aber nicht über den Einkauf — Füllware ist teurer als Porto. Der Zehn-Prozent-Gutschein gehört auf das Teil, das du sowieso wolltest, und die 30 Tage Rückgaberecht sind die Antwort auf die einzige Frage, die keine Produktseite beantwortet: ob es dir passt.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/8528wPBHQ3ZKftd_amvjuStMFa_bC_b14dY168VpSiIvlexS3O4F5cEGk_aozPOG3zq2Mv_boIx8aPv0fRGq8W_aVGM_aIP7EUy_bn_bE8aEU65pfZA_c_c?url=https%3A%2F%2Fcoofandy.de%2F" target="_blank" rel="sponsored nofollow noopener">Zu COOFANDY</a></p>
+        </div>
+        <p>Alle Preise, die Versandschwelle und das Rückgaberecht sind die Angaben, die auf der Seite stehen; Größen, Verfügbarkeit und die genauen Bedingungen an der Kasse können sich ändern, deshalb prüfe sie vor der Bestellung.</p>
+        <p style="font-size:13px;color:#888;">Coofandy 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/8528wPBHQ3ZKftd_amvjuStMFa_bC_b14dY168VpSiIvlexS3O4F5cEGk_aozPOG3zq2Mv_boIx8aPv0fRGq8W_aVGM_aIP7EUy_bn_bE8aEU65pfZA_c_c?url=https%3A%2F%2Fcoofandy.de%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

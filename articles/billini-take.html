@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billini by Occasion: Choose the Shoe Before the Outfit | BLUNT.</title>
+    <meta name="description" content="How to shop Billini by occasion rather than trend: boots, heels, flats and metallics, with the pairs and prices that suit each kind of night out.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Footwear / Audit &middot; Sep 18, 2026 &middot; 8 min</div>
+    <h1>Billini by Occasion: Choose the Shoe Before the Outfit</h1>
+        <p>The fastest way to waste $120 on a pair of shoes is to buy them for an outfit that exists for four hours. Billini's site is built to prevent exactly that: it sorts by shape, with boots, heels and ballet flats each getting their own department, and by occasion, with an After Hours edit built around silver chrome and liquid gold statement styles. The useful question is not which pair is prettiest. It is which pair the week actually has room for.</p>
+        <h2>Start with the ground, then the outfit</h2>
+        <p>A shoe decision is really three decisions: where you will be standing, for how long, and what the rest of the outfit is doing. A lawn wedding, a carpeted restaurant and a concrete gallery punish different shoes. Billini's own category copy makes the same split. Boots are where cold-weather dressing starts. Heels are pitched at everyday and beyond, not just evening. Ballet flats are sold as the balance of effortless and polished. Sunglasses are the finishing touch, whatever the forecast. Once you name the ground and the hours, the shape usually names itself.</p>
+        <h2>The shapes, and what each is for</h2>
+        <p>Boots carry the cold months and the walk between the car and the door. Heels carry the part of the evening that has photographs in it. Flats carry the twelve-hour day that starts at a desk and ends at dinner. Bags and earrings do the smallest amount of work and change the reading of everything else, which is why they should be chosen last and repeated deliberately.</p>
+        <h2>A calendar, not a wishlist</h2>
+        <p>The table below maps the occasions most people actually have between November and February to a shape and a specific pair. Prices are the regular prices shown on the product pages.</p>
+        <table>
+            <thead><tr><th>Occasion</th><th>Shape to look for</th><th>Billini pair</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Cold-weather day into night</td><td>A boot with a clean line and a heel you can walk in</td><td>Imogene in black, $130, or Noemi in chocolate, $140</td></tr>
+            <tr>
+            <td>Wedding guest or long event</td><td>A strappy metallic heel that reads as jewelry</td><td>Paros in gold metallic-multi, $120, or Marbella in gold metallic-multi, $120</td></tr>
+            <tr>
+            <td>Office, then dinner</td><td>A pointed toe that stays polished after hours</td><td>Hiliary in black mesh, $95</td></tr>
+            <tr>
+            <td>Evening party</td><td>Chrome or clear, deliberately loud</td><td>Kyleigh in clear-gold chrome, $95, or Dorla in silver metallic, $95</td></tr>
+            <tr>
+            <td>Weekend, outdoor venue</td><td>A wedge for lawns and long days</td><td>Corey in tiger, $95</td></tr>
+            <tr>
+            <td>Warm-weather dinner</td><td>A raffia sandal that reads dressed at dinner</td><td>Cove in shell-natural raffia, $100</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/9cb34jo6BJjSqST_aduYNtGjj6WxU3PKabaAXV_bgU6AbhwFoFY2dvAw3YjU7nGjJ7WXH2seIapeuk4T4ITXiUUL1G_aUXmt4cr4kZjmW24xQ_c_c?url=https%3A%2F%2Fus-billini.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Billini</a>.</p>
+        <p>The spread is narrow by design. The shoes in this list run from $85 to $140, the bags from $75 to $100, and the sunglasses are $100. That is a range where one good pair and one good bag can cover a season, provided they are not the same idea twice.</p>
+        <h2>Where the metallics belong</h2>
+        <p>The After Hours edit is explicit about its register: silver chrome and liquid gold, made for the next RSVP. That is a narrow, useful brief. Kyleigh in clear-gold chrome ($95) and Dorla in silver metallic ($95) are the loud end. Rheeta in pink shine ($85) and Royal in pale pink shine ($95) are the softer end. Gizelle in gold metallic-bone ($100) sits somewhere between a shoe and an ornament. The mistake is treating all of them as interchangeable. Pick the metal your jewelry already uses, then repeat it once, preferably in the bag rather than in a second pair of shoes.</p>
+        <h2>The bag follows the shoe</h2>
+        <p>Bags are where the outfit gets decided. The Hariette handle bag ($80) comes in a considered neutral palette, with saffiano, croc shine and linen finishes running from bone and tan through to black, and it reads as day. Monroe ($85) and Keri ($80) carry the metallic story over from After Hours. Veronica in natural raffia-chocolate ($85) is the warm-weather shoulder bag, and Alice in gold metallic ($100) is the clutch that earns its place only if the event has a table to set it down on. The Robinson ($100) does the same finishing job in sunglasses form rather than as a bag. Cordelia and Sabella shoulder bags ($75) are the cheapest route into the same idea, but the colorways shown for both carried a Sold Out flag when this was checked, so treat them as a watch list rather than a plan.</p>
+        <h2>Five rules before checkout</h2>
+        <ul>
+            <li>Free ground shipping applies across select USA states on orders over $70. A $75 shoulder bag clears it on its own; a $40 accessory does not.</li>
+            <li>Pick one metal and repeat it. Gold shoe, gold bag and gold earrings is a decision. Gold shoe with a silver bag is an accident.</li>
+            <li>Buy the flat before the second heel. The flat is the pair that gets worn between the events the heel was bought for.</li>
+            <li>Check the stock flag before building the outfit. Two of the shoulder bags shown carried a Sold Out flag when this was checked.</li>
+            <li>Read the material in the name. Saffiano, croc shine, mesh, raffia and metallic are the whole story of whether a pair reads day or night.</li>
+        </ul>
+        <h2>One season, four purchases</h2>
+        <p>A worked example: Imogene in black ($130), Paros in gold metallic-multi ($120), Hiliary in black mesh ($95) and the Hariette handle bag ($80) come to $425 at regular price. That is a boot, an evening heel, a pointed black heel for the office-to-dinner slot and a bag that works with all three. Four purchases cover a cold-weather season with nothing in the cart that only works once, and if a fifth item is going to happen, it should be the pair that replaces the weakest of the four rather than the pair that duplicates it.</p>
+        <blockquote><p>A shoe is not an accessory to the outfit. It is the part of the outfit that decides where the night can go.</p></blockquote>
+        <h2>The short version</h2>
+        <p>Name the ground and the hours, choose the shape, then choose the pair inside the price band you were going to spend anyway. Add the bag that repeats the metal, and leave the second statement pair for the season after this one.</p>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/9cb34jo6BJjSqST_aduYNtGjj6WxU3PKabaAXV_bgU6AbhwFoFY2dvAw3YjU7nGjJ7WXH2seIapeuk4T4ITXiUUL1G_aUXmt4cr4kZjmW24xQ_c_c?url=https%3A%2F%2Fus-billini.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Billini</a></p>
+        </div>
+        <p>The best Billini cart is not the one with the most pairs in it. It is the one where every pair already has a night on the calendar.</p>
+        <p style="font-size:13px;color:#888;">Billini 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/9cb34jo6BJjSqST_aduYNtGjj6WxU3PKabaAXV_bgU6AbhwFoFY2dvAw3YjU7nGjJ7WXH2seIapeuk4T4ITXiUUL1G_aUXmt4cr4kZjmW24xQ_c_c?url=https%3A%2F%2Fus-billini.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

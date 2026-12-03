@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klook Special Activities: Choose the Format, Not the Photo | BLUNT.</title>
+    <meta name="description" content="Private, small group or open session: the format decides the day. What to check on minimum numbers, instructor language and what is actually included.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Travel / Audit &middot; May 3, 2026 &middot; 8 min</div>
+    <h1>Klook Special Activities: Choose the Format, Not the Photo</h1>
+        <p>The interesting half of any travel catalogue is the part that is not a ticket: a workshop in a courtyard, a night walk with a guide who lives there, a boat that holds eight people. Klook hides these under "Explore more on Klook" and "Things to do" rather than in a single shelf, which is why the listings people choose are often the ones with the best photography rather than the best format. Format is the word that matters. The same activity can be sold as a private session, a small group of six or an open session of forty, and the three are different days out.</p>
+        <h2>Private, small group, open session</h2>
+        <p>Private means the guide, the boat or the kitchen is yours for the duration; the price is per party and the pace is yours to set. A small group has a stated maximum and a fixed route, and the quality of the day depends on who else booked. An open session is the cheapest and the least predictable: it may run with four people or with thirty. Look for the maximum number on the option. Where no number is given, assume the session can be filled, and ask the operator what the typical group size is before you pay.</p>
+        <h2>Minimum numbers and the cancellation that follows</h2>
+        <p>Small operators often require a minimum to run. Two bookings on a six-person walk may mean the walk is cancelled and you are refunded, which is correct behaviour and still ruins a day. Check whether the listing states a minimum and what happens if it is not reached: refund, reschedule, or automatic transfer to another date. On a short trip, prefer products that run regardless of numbers, or book the private version if the activity is the reason for the journey.</p>
+        <h2>What the format changes</h2>
+        <table>
+            <thead><tr><th>Format</th><th>Who sets the pace</th><th>Price basis</th><th>What to confirm</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Private session</td><td>You</td><td>Per party</td><td>Duration, inclusions</td></tr>
+            <tr>
+            <td>Small group</td><td>The guide</td><td>Per person</td><td>Maximum group size</td></tr>
+            <tr>
+            <td>Open session</td><td>The group</td><td>Per person</td><td>Typical size, start time</td></tr>
+            <tr>
+            <td>Course over days</td><td>The syllabus</td><td>Per person</td><td>Hours, materials, certificate</td></tr>
+            <tr>
+            <td>Custom departure</td><td>Negotiated</td><td>Per party</td><td>Written itinerary, deposit</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/f1aaSci1iuCtBczYqNpgBh1ELIjKkfQewSbIl035j6YxkB0n18acCBiYiJ216x23gt_aMwFTuGE8RdAv4GhbtPo_aZ4yLOLS4qyaStwsIoOA_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Shop Klook</a>.</p>
+        <h2>The instructor decides the value</h2>
+        <p>For anything taught — a cooking class, a craft workshop, a photography walk — the person leading it is the product. Look for whether the listing names them, describes their background, or mentions a studio or workshop you can find independently. Check the language of instruction and whether it is the whole session or a summary at the end. A class conducted in a language you do not follow is a demonstration, not a lesson, and that distinction belongs in the decision rather than in the review you write afterwards.</p>
+        <h2>Materials, equipment and what you carry</h2>
+        <p>Inclusions are where a special activity differs from an ordinary ticket. A workshop may provide clay and tools but not an apron; a dive may provide tanks but not a wetsuit in your size; a cooking class may include the ingredients but not the drinks served with them. Read the included list line by line and note the exclusions, then check the practical requirements: what to wear, what not to bring, whether a locker exists, whether photographs are allowed. Packing the wrong shoes can end an activity before it starts.</p>
+        <p>Duration deserves its own check. A two-hour session usually means two hours in the room, not two hours including meeting, kitting out and the walk to the site. Add the buffer in your head before you commit the afternoon, and ask whether the start time is the arrival time or the departure time. The difference of half an hour is often the difference between catching a train and watching one leave.</p>
+        <h2>Weather, seasons and the plan that bends</h2>
+        <p>Activities that happen outdoors carry a weather clause, and the clause usually favours the operator. Read what happens when the session is called off: refund, credit, or reschedule to a date you will not be there for. When the activity is the centrepiece of a trip, a movable date is worth paying for. When it is a filler, a rigid booking is fine as long as you have an indoor alternative in mind for the same afternoon.</p>
+        <h2>Discount lines and the per-party price</h2>
+        <p>Promotional text such as "At least 10% off" belongs to the shop window, and small figures like $5 in a listing usually describe a material fee or an add-on rather than the session. The number that matters is the total on the option, per party or per person, for your date. Private formats make this more important than usual, because the per-party price does not fall when one member of the group drops out, and the per-person price does not rise when one is added.</p>
+        <h2>Questions to settle before booking</h2>
+        <ul>
+            <li>Is the format private, small group or open session, and what is the maximum?</li>
+            <li>Is there a minimum number, and what happens if it is not met?</li>
+            <li>Who leads the session, and in which language?</li>
+            <li>What is included: materials, equipment, food, transport?</li>
+            <li>What should I wear or bring, and what is not allowed?</li>
+            <li>What happens if the weather cancels the session?</li>
+            <li>Is the price per person or per party, and what is the total?</li>
+        </ul>
+        <h2>Reading between the shelves</h2>
+        <p>Special activities are rarely on the first screen of a city page. "Explore more on Klook" is the better hunting ground, and "Things to do" is where the same operator's more conventional products sit, which tells you whether the unusual listing comes from a company that runs one thing well or a company that runs fifteen. A shortlist of three specific formats, with group sizes written down, beats a folder of twenty photographs.</p>
+        <blockquote><p>An activity is a format, a person and a group size. The photograph is the least reliable of the three.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/f1aaSci1iuCtBczYqNpgBh1ELIjKkfQewSbIl035j6YxkB0n18acCBiYiJ216x23gt_aMwFTuGE8RdAv4GhbtPo_aZ4yLOLS4qyaStwsIoOA_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">Find special activities on Klook</a></p>
+        </div>
+        <p>Schedules, minimum numbers and operator details change, and the current listing is where the binding version sits. <strong>Confirm the format and the group size before paying, and the day is what the description promised.</strong></p>
+        <p style="font-size:13px;color:#888;">Klook 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/f1aaSci1iuCtBczYqNpgBh1ELIjKkfQewSbIl035j6YxkB0n18acCBiYiJ216x23gt_aMwFTuGE8RdAv4GhbtPo_aZ4yLOLS4qyaStwsIoOA_c_c?url=https%3A%2F%2Fwww.klook.com" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>

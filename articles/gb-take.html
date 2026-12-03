@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food sensitivity tests: which of the three to buy | BLUNT.</title>
+    <meta name="description" content="Basic, Advanced or Ultimate? What 400+, 900+ and 1,350+ items actually mean, how the hair sample works, and what a bioresonance report can and cannot tell you.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        :root { --black:#0B0B0B; --paper:#F3F1E9; --acid:#E4FF1A; --gray:#8C8C84; --t:all .12s linear; }
+        body { font-family:'Inter',sans-serif; background:var(--paper); color:var(--black); line-height:1.7; }
+        h1,h2,h3,h4 { font-family:'Archivo Black',sans-serif; text-transform:uppercase; letter-spacing:-0.02em; line-height:1; }
+        .container { max-width:1120px; margin:0 auto; padding:0 20px; }
+        .mono { font-family:'Space Mono',monospace; }
+        header { background:var(--paper); border-bottom:3px solid var(--black); position:sticky; top:0; z-index:99; }
+        .nav-wrap { display:flex; justify-content:space-between; align-items:stretch; }
+        .logo { font-family:'Archivo Black',sans-serif; font-size:24px; text-decoration:none; background:var(--black); color:var(--paper); padding:12px 18px; border-right:3px solid var(--black); }
+        .logo em { color:var(--acid); font-style:normal; }
+        .nav-links { display:flex; }
+        .nav-links a { display:inline-flex; align-items:center; padding:0 16px; font-family:'Space Mono',monospace; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border-left:3px solid var(--black); transition:var(--t); }
+        .nav-links a:hover { background:var(--acid); }
+        .article { max-width:780px; margin:46px auto 0; }
+        .meta { font-family:'Space Mono',monospace; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:1px; }
+        .article h1 { font-size:44px; margin:14px 0 22px; }
+        .article h1 mark { background:var(--acid); padding:0 8px; }
+        .article p { font-size:17px; margin-bottom:20px; }
+        .article h2 { font-size:26px; margin:38px 0 14px; border-bottom:3px solid var(--black); padding-bottom:8px; }
+        .article ul { margin:0 0 20px 22px; } .article li { margin-bottom:8px; font-size:16px; }
+        table { width:100%; border-collapse:collapse; margin:26px 0; font-family:'Space Mono',monospace; font-size:14px; }
+        th,td { border:3px solid var(--black); padding:10px 12px; text-align:left; }
+        th { background:var(--black); color:var(--acid); text-transform:uppercase; font-size:12px; }
+        .scorebox { border:3px solid var(--black); box-shadow:8px 8px 0 var(--black); padding:26px 28px; margin:34px 0; }
+        .scorebox .n { font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1; }
+        .scorebox h4 { font-family:'Space Mono',monospace; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:8px; }
+        .pros-cons { display:grid; grid-template-columns:1fr 1fr; gap:0; border:3px solid var(--black); margin:34px 0; }
+        .pros,.cons { padding:24px; }
+        .pros { border-right:3px solid var(--black); }
+        .pros h3,.cons h3 { font-size:15px; margin-bottom:14px; }
+        .pros h3 { background:var(--acid); display:inline-block; padding:3px 8px; }
+        .cons h3 { background:var(--black); color:var(--paper); display:inline-block; padding:3px 8px; }
+        .pros li,.cons li { margin-left:18px; font-size:15px; margin-bottom:7px; }
+        .cta { background:var(--black); color:var(--paper); padding:40px 34px; margin:44px 0; text-align:center; }
+        .cta h3 { color:var(--paper); font-size:26px; margin-bottom:10px; }
+        .cta p { color:#B7B7AC; font-size:15px; margin-bottom:22px; }
+        .btn { display:inline-block; font-family:'Space Mono',monospace; font-weight:700; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; padding:16px 30px; background:var(--acid); color:var(--black); border:3px solid var(--acid); transition:var(--t); }
+        .btn:hover { background:var(--paper); color:var(--black); }
+        .related { margin-top:50px; border-top:3px solid var(--black); padding-top:26px; }
+        .related h2 { font-family:'Space Mono',monospace; font-size:13px; letter-spacing:2px; text-transform:uppercase; border:none; padding:0; margin-bottom:16px; }
+        .related a { display:block; font-family:'Archivo Black',sans-serif; font-size:20px; text-transform:uppercase; text-decoration:none; margin-bottom:12px; }
+        .related a:hover { background:var(--acid); }
+        footer { background:var(--black); color:var(--paper); margin-top:70px; }
+        .foot-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:34px; padding:50px 0 28px; }
+        .foot-col h4 { font-size:14px; color:var(--acid); margin-bottom:14px; }
+        .foot-col p { color:#B7B7AC; font-size:14px; }
+        .foot-col a { display:block; color:#B7B7AC; text-decoration:none; margin-bottom:9px; font-size:14px; }
+        .foot-col a:hover { color:var(--acid); }
+        .copyright { border-top:3px solid #2A2A26; padding:16px 0; font-family:'Space Mono',monospace; font-size:11px; text-transform:uppercase; color:var(--gray); text-align:center; }
+        @media(max-width:768px){ .article h1{font-size:31px;} .pros-cons{grid-template-columns:1fr;} .pros{border-right:none;border-bottom:3px solid var(--black);} .foot-grid{grid-template-columns:1fr 1fr;} .nav-links{display:none;} }
+        @media(max-width:560px){ .foot-grid{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+    <div class="container nav-wrap">
+        <a href="../index.html" class="logo">BLUNT<em>.</em></a>
+        <nav class="nav-links">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#roasts">Reviews</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#privacy">Privacy</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+<article class="article">
+    <div class="meta">Beauty / Audit &middot; May 3, 2026 &middot; 8 min</div>
+    <h1>Food sensitivity tests: which of the three to buy</h1>
+        <p>The odd thing about shopping for a food sensitivity test is that the cheapest option is also the most comprehensive. On the Simply Sensitivity Checks site, the Ultimate test sits at £34.99 while the Basic test is discounted from £79.99 to £19.99. That is not a pricing error — it is a discount structure — but it does make the usual “spend more, get more” logic useless. The only way to choose is to decide what you actually want to explore, then check which test covers it.</p>
+        <h2>Three tests, one hair sample</h2>
+        <p>All three tests use the same method: you activate the kit with its reference number, collect 5–10 strands of hair from the head, arm or body, post the sample to the UK laboratory, and receive a personalised report by email within 3–5 working days of the sample arriving. There are no needles and no blood samples. Because the physical process is identical, the difference between the tests is entirely in the report: how many items are compared and which categories are included.</p>
+        <h2>What each test actually covers</h2>
+        <table>
+            <thead><tr><th>Test</th><th>Coverage</th><th>Includes</th><th>Price on the page</th></tr></thead>
+            <tbody>
+            <tr>
+            <td>Basic</td><td>400+ items</td><td>Food and drink, 12 food groups including dairy, gluten, meat, fish and drinks</td><td>£19.99, reduced from £79.99</td></tr>
+            <tr>
+            <td>Advanced</td><td>900+ items</td><td>Everything in Basic plus dust, pet dander, mould, vitamins, minerals, metals and gut health</td><td>£29.99, reduced from £119.99</td></tr>
+            <tr>
+            <td>Ultimate</td><td>1,350+ items</td><td>Everything in Advanced plus food additives such as colours, preservatives and sweeteners, and a 12-step nutrition guide</td><td>£34.99</td></tr>
+            </tbody>
+        </table>
+        <p>Full range and current prices: <a href="https://app.partnermatic.com/track/150ddZngVl81IZw_b_aPIAg0V8PMRlodAhwO0vlxlpsoSc7qUXfySfRPMbWDuncliL2eATuaWLQN1nZbfSutvyYcwuYllMAhRJd2xRW6jjSw_c_c?url=https%3A%2F%2Fgb.simplysensitivitychecks.com%2F" target="_blank" rel="sponsored nofollow noopener">Shop Gb</a>.</p>
+        <p>Read the third column as a decision tree rather than a list. If your question is “which everyday foods might be behind bloating or discomfort”, Basic answers it. If the question includes your environment — a dusty flat, a pet, a damp bedroom — Advanced is the first test that covers it. If you eat a lot of packaged food and want additives included, only Ultimate does that. Paying for coverage you will not read is the most common way to waste money here.</p>
+        <h2>The price is not the ranking</h2>
+        <p>Basic at £19.99 and Ultimate at £34.99 look like a bargain ladder, but the numbers describe discounts, not quality tiers. The Basic test is the one with the deepest reduction because it is the entry product; the Ultimate test is the broadest because it includes everything. What matters is the report you will actually use: a 1,350-item list is not more useful than a 400-item list if the extra 950 items are dust, metals and additives you were not asking about. On the other hand, if you are buying for a household with a pet and a damp patch, the Advanced report is the one that answers the question you started with.</p>
+        <h2>What the four steps involve</h2>
+        <p>The process is deliberately simple, and the only step people get wrong is the first one. Activating the kit means entering the unique reference number on the lab's activation page before collecting the sample — a kit that is never activated is a kit that produces no result. The hair collection is 5–10 strands, which is less than most people expect. The sample goes back by post to the UK laboratory, and the clock starts when it arrives, not when you send it: the page advises allowing up to a week for delivery. Then the report arrives by email. Timing is worth planning: the working days start when the sample reaches the lab, so a test ordered before a dietitian appointment should be sent the same week, not left in a drawer.</p>
+        <h2>What a bioresonance report can and cannot do</h2>
+        <p>The service is explicit about its method: it uses bioresonance, comparing the sample against hundreds of everyday foods, drinks and other items, and produces a wellness report. It is equally explicit about the limit: bioresonance has not been clinically validated to identify food intolerances, diagnose allergies or determine nutrient deficiencies. That is not a reason to avoid the test, but it is a reason to use it correctly — as a starting point for a food diary or an elimination plan, not as a diagnosis. If you have ongoing symptoms, or you are thinking about cutting out a food group, take the report to a doctor or a registered dietitian rather than acting on it alone. This is also why the Advanced and Ultimate reports come with an elimination diet guide and meal planning: the report is a map, the plan is the route.</p>
+        <h2>Who should not buy it</h2>
+        <p>Anyone who has had a severe reaction soon after eating — swelling of the lips or throat, hives, difficulty breathing — should speak to a doctor or an allergist instead. The quiz also asks about the person's age and whether they are pregnant or breastfeeding before it recommends a test, and it can conclude that the test is not suitable. A sensitivity test is a wellness product, not an emergency tool, and no report replaces a clinical allergy test — if the reaction was severe, the test is the wrong place to start.</p>
+        <h2>How to choose in one minute</h2>
+        <ul>
+            <li>Food only: Basic covers 400+ food and drink items.</li>
+            <li>Food plus your environment: Advanced adds dust, pet dander, mould, vitamins, minerals, metals and gut health.</li>
+            <li>Food, environment and additives: Ultimate adds colours, preservatives and sweeteners.</li>
+            <li>Unsure: use the quiz, which asks about the person, their home and what they want from the report.</li>
+            <li>Check the price on the product page before ordering: the sale prices move.</li>
+        </ul>
+        <blockquote><p>The right test is not the one with the longest list. It is the one whose report answers the question you were already asking.</p></blockquote>
+        <div class="cta">
+            <p><a class="btn" href="https://app.partnermatic.com/track/150ddZngVl81IZw_b_aPIAg0V8PMRlodAhwO0vlxlpsoSc7qUXfySfRPMbWDuncliL2eATuaWLQN1nZbfSutvyYcwuYllMAhRJd2xRW6jjSw_c_c?url=https%3A%2F%2Fgb.simplysensitivitychecks.com%2F" target="_blank" rel="sponsored nofollow noopener">Compare the Simply Sensitivity Checks tests</a></p>
+        </div>
+        <p>Start from the question, not the discount: food alone, food and environment, or everything including additives. Then check the current price and the delivery time on the product page — sale prices and postal delays both change, and the report only begins when the sample reaches the lab.</p>
+        <p style="font-size:13px;color:#888;">Gb 的內容與價格以官網即時顯示為準（<a href="https://app.partnermatic.com/track/150ddZngVl81IZw_b_aPIAg0V8PMRlodAhwO0vlxlpsoSc7qUXfySfRPMbWDuncliL2eATuaWLQN1nZbfSutvyYcwuYllMAhRJd2xRW6jjSw_c_c?url=https%3A%2F%2Fgb.simplysensitivitychecks.com%2F" target="_blank" rel="sponsored nofollow noopener">官網</a>）。本站部分連結為聯盟連結，成交時我們可能獲得佣金，不影響你支付的價格。</p>
+</article>
+</main>
+
+<footer id="privacy">
+    <div class="container">
+        <div class="foot-grid">
+            <div class="foot-col">
+                <h4>BLUNT.</h4>
+                <p>A no-hype product review zine for North America and Europe. We test the thing, then we tell you the truth.</p>
+            </div>
+            <div class="foot-col">
+                <h4>Categories</h4>
+                <a href="../index.html#cats">Home &amp; Kitchen</a>
+                <a href="../index.html#cats">Tech &amp; Audio</a>
+                <a href="../index.html#cats">Apparel</a>
+                <a href="../index.html#cats">Beauty</a>
+            </div>
+            <div class="foot-col">
+                <h4>Pages</h4>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#roasts">All Reviews</a>
+                <a href="../index.html#about">About</a>
+            </div>
+            <div class="foot-col">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Affiliate Disclosure</a>
+                <a href="#">Disclaimer</a>
+            </div>
+        </div>
+        <div class="copyright">&copy; 2026 BLUNT. All Rights Reserved. Some links are affiliate links.</div>
+    </div>
+</footer>
+</body>
+</html>
